@@ -1,4 +1,3 @@
-1.[Home](https://github.com/nexb/vulnerablecode/wiki)
 + [Abstract](https://github.com/nexb/vulnerablecode/wiki/Abstract)
 + [Outline](https://github.com/nexb/vulnerablecode/wiki/Outline)
 + [Blank-Page](https://github.com/nexb/vulnerablecode/wiki/Blank-Page)
