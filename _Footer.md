@@ -1,0 +1,1 @@
+ Guo, Minzhe, and Ju An Wang. "An ontology-based approach to model common vulnerabilities and exposures in information security." ASEE Southeast Section Conference. 2009.
