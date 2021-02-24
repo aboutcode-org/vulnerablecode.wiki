@@ -10,23 +10,26 @@ See [ticket at scancode io](https://github.com/nexB/scancode.io/issues/101)
 
 ## More data sources :
 
-See https://github.com/nexB/vulnerablecode#how for background info. We want to  search for more vulnerability data sources and consume them.
+See https://github.com/nexB/vulnerablecode#how for background info. We want to search for more vulnerability data sources and consume them.
 
 ## CI integration:
 
 Create a CI integrations which would scan the codebase for packages using SBOM tools like scancode-toolkit. Then verify whether each of the package is safe. Implement a Github action, jenkins plugins which do this . 
 
-## Vulnerability Workbench:
+## Vulnerability review Workbench:
 
-Add UI components, which would enable users to triage vulnerabilities. This would include displaying references and helpers to link the vulnerability to packages. VulnerableCode should obviously consume this newly minted data.
+We could add UI components that would enable reviewers to triage, refine, improve and curate vulnerability data. This could include linking and displaying references and helpers to link the vulnerability to packages. VulnerableCode should obviously consume this newly minted data.
 
-## NLP on vulnerability descriptions: 
+## Use NLP and machine learning to "understand" vulnerability descriptions:
 
-Often security advisories don't give information of what packages are vulnerable in a structured way. Create a system which would infer vulnerable packages by parsing the vulnerability description.
+Often security advisories do not provide structured information on which package and package versions are vulnerable. We could create a system which would infer vulnerable package name and version(s) by parsing the vulnerability description using natural language processing techniques and heuristics.
 
-## Vulnerability Scanners: 
+## Vulnerability code scanners (e.g. static code analysis): 
 
-Create scanners which would verify whether a codebase is vulnerable to a vulnerability. This is different than checking for vulnerable packages by looking at the SBOM. Essentially the scanner should check for whether the vulnerable code is called, are the environmental conditions conducive to the vulnerability etc.
+Create scanners which would verify whether a codebase is vulnerable to a vulnerability. Once we know that a vulnerable package is in use, a scanner could check for whether the vulnerable code is called, or if environmental conditions or configuration are conducive to the vulnerability, etc. This could be based on yara rules, OpenVAS or similar. Or based on Eclipse Steady and deeper code analysis, static or dynamic.
 
+## Exploits references as alternative to scanner: 
+
+We can collect exploits and PoC that can verify whether a codebase is vulnerable to a given package vulnerability. Once we know that a vulnerable package is in use, the exploit could be to check for whether the vulnerable code is effectively being called.
 
 
