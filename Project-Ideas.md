@@ -11,10 +11,17 @@ See [ticket at scancode io](https://github.com/nexB/scancode.io/issues/101)
 ## More data sources :
 
 See https://github.com/nexB/vulnerablecode#how for background info. We want to search for more vulnerability data sources and consume them.
+There is a large number of pending tickets for data sources. See https://github.com/nexB/vulnerablecode/issues?q=is%3Aissue+is%3Aopen+label%3A"Data+collection"
 
-## CI integration:
+## Generic issues mining :
 
-Create a CI integrations which would scan the codebase for packages using SBOM tools like scancode-toolkit. Then verify whether each of the package is safe. Implement a Github action, jenkins plugins which do this . 
+The project would be to provide a way to effectively mine issues (such as GitHub issues) for possible unreported vulnerabilities.
+For a start this should be focused on a few prominent repos.
+
+
+## CI integrations:
+
+Create a CI integrations which would scan the codebase for packages using SBOM tools like scancode-toolkit. Then verify whether each of the package is safe. Implement a Github action, jenkins plugins that does this . 
 
 ## Vulnerability review Workbench:
 
