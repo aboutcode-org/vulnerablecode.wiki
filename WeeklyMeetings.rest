@@ -1,2 +1,32 @@
 Meeting on Monday 2021-06-13 at 09:00 UTC
 ==============================================
+
+Participants:
+
+- Shivam @sbs2001
+- Philippe @pombredanne
+
+
+Agenda:
+
+1. Code review of https://github.com/nexB/vulnerablecode/pulls/467 (Shivam)
+2. Integration for significant volume of vulnerability lookups (Shivam)
+3. Getting to clean slate to avoid upcoming merge conflicts (Philippe) 
+
+
+1. code review of https://github.com/nexB/vulnerablecode/pulls/467
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+
+2. integration for significant volume of vulnerability lookups
+~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+
+To integrate VulnerableCode (VC) in ScanCode.io and other tools that can make intensive lookups on may packages, we would need to have a way to efficiently partially mirror VC data though API and reuse the VC models on the client application side (when based on the same stack like it is the case with ScanCode.io). Other things to consider:
+
+- using pub/sub or webhooks?
+
+We need an issue for this. Design is needed 
+
+
+
+
