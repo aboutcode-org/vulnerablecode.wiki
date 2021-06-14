@@ -17,6 +17,15 @@ Agenda:
 1. code review of https://github.com/nexB/vulnerablecode/pulls/467
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
 
+"Time travel" is to find about the range of affected package versions "at the time" of publication of an advisory.
+
+Follow ups:
+
+- https://github.com/nexB/vulnerablecode/issues/481
+- https://github.com/nexB/vulnerablecode/issues/482
+- https://github.com/nexB/vulnerablecode/issues/483
+- https://github.com/nexB/vulnerablecode/issues/484
+
 
 2. integration for significant volume of vulnerability lookups
 ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
@@ -28,5 +37,6 @@ To integrate VulnerableCode (VC) in ScanCode.io and other tools that can make in
 We need an issue for this. Design is needed 
 
 
+3. was not discussed.
 
 
