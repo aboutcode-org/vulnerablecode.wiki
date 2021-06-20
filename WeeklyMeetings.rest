@@ -1,9 +1,9 @@
 We are trying to meeting online using Jitsi once a week.
 Everyone is welcomed
-The time is Tuesday's at 09:00 UTC
+The time is Monday's at 08:00 UTC
 Join at https://gitter.im/aboutcode-org/vulnerablecode and https://meet.jit.si/VulnerableCode
 
-Meeting on Tuesday 2021-06-22 at 09:00 UTC
+Meeting on Monday 2021-06-21 at 08:00 UTC
 ==============================================
 
 
