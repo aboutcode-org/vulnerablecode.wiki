@@ -3,8 +3,88 @@ Everyone is welcomed
 The time is Monday's at 08:00 UTC
 Join at https://gitter.im/aboutcode-org/vulnerablecode and https://meet.jit.si/VulnerableCode
 
-Meeting on Monday 2021-06-21 at 08:00 UTC
+Meeting on Thursday 2021-05-15 at 12:00 UTC
 ==============================================
+
+Participants:
+
+- @pombredanne
+- @Hritik14
+
+The proposed agenda is:
+
+- documentation of new importers
+- alpine package versions
+- sorting imports
+- issue #494
+
+These two items were not discussed:
+- security review status
+- server and infra
+
+
+Documentation of new importers
+----------------------------------------
+- we should progressively adopt the same documentation structure as scancode.io
+  Docker files: we should progressively copy the same structure and approach as in scancode.io
+- Also README.rst needs to be beefed up and 
+
+
+Alpine package versions: notes and TODO
+------------------------------------
+- add license to alpine advisory
+- diff yaml and JSON from alpine secdb
+- consider using alpine distro main/arch/version in alpine purls
+- switch to using json fo alpine secbd instead of YAML
+- Most of https://github.com/nexB/vulnerablecode/pull/436 need to be revisited as we are now losing data
+- https://github.com/nexB/vulnerablecode/pull/449
+
+
+TODO
+-------------------
+- create ticket to refactor importer_yielder.py
+- revisit time travel. It should not be part of importer but something that is about data improvement, inference and refinements
+- and something that is about data improvement, inference and refinements should be a separate tool
+
+Pending PRs
+-------------
+
+Let's close the ones that are not from Hritik14 
+
+We pinged:
+- https://github.com/nexB/vulnerablecode/pull/391 : will need to be closed or finished by us
+- https://github.com/nexB/vulnerablecode/pull/408 : pinged
+- https://github.com/nexB/vulnerablecode/pull/400 : pinged
+- https://github.com/nexB/vulnerablecode/pull/464 : pinged
+
+
+494 https://github.com/nexB/vulnerablecode/issues/494
+-------------------------------------------------------
+
+This is also related to https://github.com/nexB/vulnerablecode/pull/436
+Eventually we need a common way to obtain a range of version for a given importer (or rather for job that's fixing data after imports)
+
+
+Other topics:
+-------------------
+
+- Isn't it a standard linux convention to have local configs take precedence over ones in /etc ?
+https://github.com/nexB/scancode.io/blob/a249402fbbdebd84e0f298d15cb4c3702bf41e63/scancodeio/settings/base.py#L33-L35 appears to do it in reverse
+
+- sorting imports should be done only when we have no or few in flight PRs
+
+- commit messages are not informative at all and we should make this explicit
+Possibly we should use the same approach as the kernel and reject commits without a message body
+There may be a bot for this
+
+- https://xenproject.org/developers/security-policy/
+ license is not clear
+
+- updated_advisories should be the same API for every importer and it is a mess now
+
+
+
+
 
 
 
