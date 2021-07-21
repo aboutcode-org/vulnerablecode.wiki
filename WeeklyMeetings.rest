@@ -4,6 +4,36 @@ The time is every Tuesday at 14:00 UTC, 17:30 IST, 15:00 CEST
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
+Next Meeting agenda Wednesday 2021-07-21 at 13:00 UTC
+==============================================
+
+- 
+
+
+
+Meeting on Wednesday 2021-07-21 at 13:00 UTC
+==============================================
+
+Participants:
+
+- @pombredanne
+- @Hritik14
+- @sbs2001
+
+
+The proposed agenda is:
+
+- [ ] security review status
+- [ ] server / infrastructure
+- [ ] SVN for git tags: which approach or dep using
+- [ ] Zip file in testcases: 
+https://github.com/nexB/vulnerablecode/pull/393#discussion_r668006209
+
+- [ ] Add API rate limiting and auth 
+https://github.com/nexB/vulnerablecode/issues/460
+- [ ] Revert time traveling - how to go about it ?
+
+
 Meeting on Thursday 2021-07-15 at 12:00 UTC
 ==============================================
 
