@@ -26,12 +26,78 @@ The proposed agenda is:
 - [ ] security review status
 - [ ] server / infrastructure
 - [ ] SVN for git tags: which approach or dep using
-- [ ] Zip file in testcases: 
-https://github.com/nexB/vulnerablecode/pull/393#discussion_r668006209
-
-- [ ] Add API rate limiting and auth 
-https://github.com/nexB/vulnerablecode/issues/460
+- [ ] Zip file in testcases: https://github.com/nexB/vulnerablecode/pull/393#discussion_r668006209
+- [ ] Add API rate limiting and auth  https://github.com/nexB/vulnerablecode/issues/460
 - [ ] Revert time traveling - how to go about it ?
+
+
+security review status
+--------------------------
+
+- All tickets are entered
+
+Server / infrastructure
+------------------------
+
+- Delayed for now, will deploy on provisioned server. Philippe to work on it sometimes between this and next week
+- No more Django migration reset
+ 
+SVN for git tags: which approach or dep using
+--------------------------------------------------
+- using `svn --xml ls <repo>/tags/ should be enough
+
+
+Zip file in testcases
+--------------------------------------------------
+
+These take a lot of space and cannot be diffed. Text files are better.
+See https://github.com/nexB/vulnerablecode/pull/393#discussion_r668006209
+The code in rust and npm importers likely refactoring to use a different approach, but feel free to refactor.
+
+Conclusion: tests and code refactoring may make the zip file usage moot.
+
+
+Add API rate limiting and auth
+---------------------------------------
+
+- https://github.com/nexB/vulnerablecode/issues/460
+- Using the DRF AnonRateThrottle should be good enough for a start
+
+
+Revert time traveling - how to go about it ?
+------------------------------------------------
+
+Definition: finding the set of versions that existed for a package at a point in the past when the advisory was published.
+
+- Advisory without correct/actionable package/version info
+  - goes into a review queue, or error log
+  - especially if we are missing which version of a package the bug is fixed in
+
+- Advisory with well defined set of impacted and fixed packages
+  - there no problem and we should import this alright 
+
+- Advisory with only one of impacted or fixed packages, both well defined
+  - we should import this alright
+  - it is OK to have no fix
+  - it is OK to have knowledge of when the bug was introduced: 
+    - do we want to time travel to fin
+
+- Advisory with  impacted or fixed packages using open ranges
+
+
+
+TODO:
+------
+
+- review usage of `def test_foo(self, _)` with an underscaore in tests
+See https://github.com/nexB/vulnerablecode/blob/05fcc64f2b48b186b7f742a2adf869b82293b024/vulnerabilities/tests/test_npm.py#L88
+
+- review #nopep8 and #NOQA tags 
+
+- the npm importer design could be improved
+
+
+
 
 
 Meeting on Thursday 2021-07-15 at 12:00 UTC
