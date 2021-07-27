@@ -4,11 +4,47 @@ The time is every Tuesday at 14:00 UTC, 17:30 IST, 15:00 CEST
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
+Next Meeting agenda Wednesday 2021-07-28 at 14:00 UTC
+=======================================================
+
+- [ ] Refactor / Redesign importers to strictly import 
+- [ ] Dump set_api from DataSource
+	- Knowing all the existing versions is not necessary to **collect** Advisories
+	- Strictly no inference
+- [ ] Revisit updated_advisories vs added_advisories
+- [ ] Consistent naming for fixed / vulnerable packages. No other package type should exist in a DataSource
+
+
+Meeting on Tuesday 2021-07-27 at 13:00 UTC
+==============================================
+
+Participants:
+
+- @pombredanne
+- @Hritik14
+
+Minutes:
+
+- Revert virtualenv caching in GitHub actions
+    - We don't want any surprises
+    - Ticket: https://github.com/nexB/vulnerablecode/issues/515
+- Introduce labels in Dockerfile 
+    - We need to decide on which labels would be there. 
+    - Needs to be done in all AbouteCode projects, currently verified absence in VulnerableCode, ScancodeIO
+    - Ticket: https://github.com/nexB/vulnerablecode/issues/513
+- TravisCI
+    - Get rid of ``webhooks``
+    - Get rid of TravisCI totally
+        - This is redundant after https://github.com/nexB/vulnerablecode/pull/295
+- Decide on python versions VulnerableCode supports. 
+    - Currently move forward with ``3.8.11-slim-buster``
+    - Ticket: https://github.com/nexB/vulnerablecode/issues/512
+
+
 Next Meeting agenda Wednesday 2021-07-21 at 13:00 UTC
 ==============================================
 
 - 
-
 
 
 Meeting on Wednesday 2021-07-21 at 13:00 UTC
