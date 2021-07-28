@@ -21,7 +21,7 @@ Next Meeting agenda Wednesday 2021-07-28 at 14:00 UTC
           This is the defacto image. If you are unsure about what your needs are, you probably want to use this one. It is designed to be used both as a throw away container (mount your source code and start the container to start your app), as well as the base to build other images off of.
         - Docker upstream also recommends not to use ``-slim`` version unless there are space constraints
         - Docker images are reusable
-        - Using a ``-silm`` requires to explicitly install ``build-essential`` and ``libpq-dev``
+        - Using a ``-silm`` requires to explicitly install ``build-essential``, ``libpq-dev`` and ``git``
         - Drastically increases Docker build time as now our image doesn't reuse already installed PYTHON image
 
 Meeting on Tuesday 2021-07-27 at 13:00 UTC
