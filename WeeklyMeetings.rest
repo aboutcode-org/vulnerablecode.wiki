@@ -4,8 +4,20 @@ The time is every Tuesday at 14:00 UTC, 17:30 IST, 15:00 CEST
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Next Meeting agenda Wednesday 2021-07-28 at 14:15 UTC
+Next Meeting agenda Tuesday 2021-08-03 at 14:00 UTC
+=====================================================
+-
+
+Meeting on Wednesday 2021-07-28 at 14:15 UTC
 =======================================================
+
+Participants:
+
+- @pombredanne
+- @Hritik14
+- @Divya
+
+Agenda: 
 
 - [x] Refactor / Redesign importers to strictly import 
 - [x] Dump set_api from DataSource
@@ -31,7 +43,7 @@ Dump set_api from DataSource: Yes. Separate them. We cannot **not** import a vul
 
 importer_yielder
 ----------------
-Dump this. We can have data related to importer inside importers themselves. Problems with import yielder:
+Dump this. We can have data related to importer inside importers themselves. Problems with ``import_yielder``:
     - Doesn't make sure importer class is actually a class
     - No type checking
     - This is a setting thing. It could appear as a Django setting (perhaps), which would enable/activate importers with fully qualified class names with module prefixes. Let's discuss this later in detail.
