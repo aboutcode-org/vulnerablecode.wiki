@@ -15,6 +15,7 @@ Next Meeting agenda Wednesday 2021-07-28 at 14:00 UTC
 - [ ] Consistent naming for fixed / vulnerable packages. No other package type should exist in a DataSource
 - [ ] Should a container be used instead of ``make postgres`` in scancodeIO ? 
         - https://github.com/nexB/scancode.io/blob/4bebd7ae88ecaa00eb526bd831530c497903faf8/.github/workflows/ci.yml#L15-L28
+- [ ] Should Dockerfiles create virtualenvs as well ? 
 
 Meeting on Tuesday 2021-07-27 at 13:00 UTC
 ==============================================
