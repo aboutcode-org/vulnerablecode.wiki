@@ -22,6 +22,7 @@ Next Meeting agenda Wednesday 2021-07-28 at 14:00 UTC
         - Docker upstream also recommends not to use ``-slim`` version unless there are space constraints
         - Docker images are reusable
         - Using a ``-silm`` requires to explicitly install ``build-essential`` and ``libpq-dev``
+        - Drastically increases Docker build time as now our image doesn't reuse already installed PYTHON image
 
 Meeting on Tuesday 2021-07-27 at 13:00 UTC
 ==============================================
