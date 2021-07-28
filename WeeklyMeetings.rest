@@ -16,6 +16,12 @@ Next Meeting agenda Wednesday 2021-07-28 at 14:00 UTC
 - [ ] Should a container be used instead of ``make postgres`` in scancodeIO ? 
         - https://github.com/nexB/scancode.io/blob/4bebd7ae88ecaa00eb526bd831530c497903faf8/.github/workflows/ci.yml#L15-L28
 - [ ] Should Dockerfiles create virtualenvs as well ? 
+- [ ] ScancodeIO uses ``FROM python:3.9`` in Dockerflie
+        - Docker upstream says:
+          This is the defacto image. If you are unsure about what your needs are, you probably want to use this one. It is designed to be used both as a throw away container (mount your source code and start the container to start your app), as well as the base to build other images off of.
+        - Docker upstream also recommends not to use ``-slim`` version unless there are space constraints
+        - Docker images are reusable
+        - Using a ``-silm`` requires to explicitly install ``build-essential`` and ``libpq-dev``
 
 Meeting on Tuesday 2021-07-27 at 13:00 UTC
 ==============================================
