@@ -13,7 +13,8 @@ Next Meeting agenda Wednesday 2021-07-28 at 14:00 UTC
 	- Strictly no inference
 - [ ] Revisit updated_advisories vs added_advisories
 - [ ] Consistent naming for fixed / vulnerable packages. No other package type should exist in a DataSource
-
+- [ ] Should a container be used instead of ``make postgres`` in scancodeIO ? 
+        - https://github.com/nexB/scancode.io/blob/4bebd7ae88ecaa00eb526bd831530c497903faf8/.github/workflows/ci.yml#L15-L28
 
 Meeting on Tuesday 2021-07-27 at 13:00 UTC
 ==============================================
