@@ -4,7 +4,7 @@ The time is every Tuesday at 14:00 UTC, 17:30 IST, 15:00 CEST
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Next Meeting agenda Wednesday 2021-07-28 at 14:00 UTC
+Next Meeting agenda Wednesday 2021-07-28 at 14:15 UTC
 =======================================================
 
 - [ ] Refactor / Redesign importers to strictly import 
@@ -13,10 +13,10 @@ Next Meeting agenda Wednesday 2021-07-28 at 14:00 UTC
 	- Strictly no inference
 - [ ] Revisit updated_advisories vs added_advisories
 - [ ] Consistent naming for fixed / vulnerable packages. No other package type should exist in a DataSource
-- [ ] Should a container be used instead of ``make postgres`` in scancodeIO ? 
+- [x] Should a container be used instead of ``make postgres`` in scancodeIO ? 
         - https://github.com/nexB/scancode.io/blob/4bebd7ae88ecaa00eb526bd831530c497903faf8/.github/workflows/ci.yml#L15-L28
-- [ ] Should Dockerfiles create virtualenvs as well ? 
-- [ ] ScancodeIO uses ``FROM python:3.9`` in Dockerflie
+- [x] Should Dockerfiles create virtualenvs as well ? 
+- [x] ScancodeIO uses ``FROM python:3.9`` in Dockerflie
         - Docker upstream says:
           This is the defacto image. If you are unsure about what your needs are, you probably want to use this one. It is designed to be used both as a throw away container (mount your source code and start the container to start your app), as well as the base to build other images off of.
         - Docker upstream also recommends not to use ``-slim`` version unless there are space constraints
@@ -24,6 +24,22 @@ Next Meeting agenda Wednesday 2021-07-28 at 14:00 UTC
         - Using a ``-silm`` requires to explicitly install ``build-essential``, ``libpq-dev``, ``git`` and in future ``svn``
         - Most of the aforementioned packages come preninstalled in buster
         - Drastically increases Docker build time as now our image doesn't reuse already installed PYTHON image
+
+Should a container be used instead of ``make postgres`` in scancodeIO
+----------------------------------------------------------------------
+Let's create an issue about control of versions in both places.
+
+Should Dockerfiles create virtualenvs as well ?
+------------------------------------------------
+Yes. Even ScancodeIO should do that. 
+TODO: Create ticket: https://github.com/nexB/scancode.io/blob/4bebd7ae88ecaa00eb526bd831530c497903faf8/Dockerfile#L52
+
+ScancodeIO uses ``FROM python:3.9`` in Dockerflie
+--------------------------------------------------
+In CI tests: Be explicit- ``3.8.11-buster``
+In Docker: Let's support ``3.8``
+A test for docker-build and run
+
 
 Meeting on Tuesday 2021-07-27 at 13:00 UTC
 ==============================================
