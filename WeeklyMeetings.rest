@@ -12,7 +12,7 @@ Next Meeting agenda Wednesday 2021-07-28 at 14:15 UTC
 	- Knowing all the existing versions is not necessary to **collect** Advisories
 	- Strictly no inference
 - [x] Revisit updated_advisories vs added_advisories
-- [] Consistent naming for fixed / vulnerable packages. No other package type should exist in a DataSource
+- [x] Consistent naming for fixed / vulnerable packages. No other package type should exist in a DataSource
 - [x] Should a container be used instead of ``make postgres`` in scancodeIO ? 
         - https://github.com/nexB/scancode.io/blob/4bebd7ae88ecaa00eb526bd831530c497903faf8/.github/workflows/ci.yml#L15-L28
 - [x] Should Dockerfiles create virtualenvs as well ? 
@@ -42,6 +42,10 @@ Revisit updated_advisories vs added_advisories
 - This should be handled by the framework before doing an **update** to the advisory. Something that could exist at the insertion time of importer (process_advisory). 
 - Incremental update should be attribute of an specific importer which has that capability. 
 - Importers have to return via one single function with the Advisory with some marks if they are new **updated** advisories. Importers with incremental supports will have different frequency of run, different entry points etc
+
+Consistent naming for fixed / vulnerable packages
+-----------------------------------------------------
+Inspired from https://tinyurl.com/vuln-json we'll use affects and fixed.
 
 Should a container be used instead of ``make postgres`` in scancodeIO
 ----------------------------------------------------------------------
