@@ -27,12 +27,12 @@ Next Meeting agenda Wednesday 2021-07-28 at 14:15 UTC
 
 Should a container be used instead of ``make postgres`` in scancodeIO
 ----------------------------------------------------------------------
-Let's create an issue about control of versions in both places.
+Let's create an issue about control of versions (here postgres version) in both places. Then fix them at a later stage with similar fixes.
 
 Should Dockerfiles create virtualenvs as well ?
 ------------------------------------------------
 Yes. Even ScancodeIO should do that. 
-TODO: Create ticket: https://github.com/nexB/scancode.io/blob/4bebd7ae88ecaa00eb526bd831530c497903faf8/Dockerfile#L52
+TODO: Create ticket : https://github.com/nexB/scancode.io/blob/4bebd7ae88ecaa00eb526bd831530c497903faf8/Dockerfile#L52
 
 ScancodeIO uses ``FROM python:3.9`` in Dockerflie
 --------------------------------------------------
