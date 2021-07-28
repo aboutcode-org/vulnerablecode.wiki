@@ -7,8 +7,8 @@ And https://meet.jit.si/VulnerableCode
 Next Meeting agenda Wednesday 2021-07-28 at 14:15 UTC
 =======================================================
 
-- [ ] Refactor / Redesign importers to strictly import 
-- [ ] Dump set_api from DataSource
+- [x] Refactor / Redesign importers to strictly import 
+- [x] Dump set_api from DataSource
 	- Knowing all the existing versions is not necessary to **collect** Advisories
 	- Strictly no inference
 - [ ] Revisit updated_advisories vs added_advisories
@@ -24,6 +24,17 @@ Next Meeting agenda Wednesday 2021-07-28 at 14:15 UTC
         - Using a ``-silm`` requires to explicitly install ``build-essential``, ``libpq-dev``, ``git`` and in future ``svn``
         - Most of the aforementioned packages come preninstalled in buster
         - Drastically increases Docker build time as now our image doesn't reuse already installed PYTHON image
+
+Refactor / Redesign importers to strictly import
+---------------------------------------------------
+Dump set_api from DataSource: Yes. Separate them. We cannot **not** import a vulnerability when we don't have version info. We need advisories however we get. Clean organization of code in separate modules/functions should be there.
+
+importer_yielder
+----------------
+Dump this. We can have data related to importer inside importers themselves. Problems with import yielder:
+    - Doesn't make sure importer class is actually a class
+    - No type checking
+    - This is a setting thing. It could appear as a Django setting (perhaps), which would enable/activate importers with fully qualified class names with module prefixes. Let's discuss this later in detail.
 
 Should a container be used instead of ``make postgres`` in scancodeIO
 ----------------------------------------------------------------------
