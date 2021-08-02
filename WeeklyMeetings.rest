@@ -6,7 +6,11 @@ And https://meet.jit.si/VulnerableCode
 
 Next Meeting agenda Tuesday 2021-08-03 at 14:00 UTC
 =====================================================
--
+
+Agenda:
+
+- Deployment
+- Importer restructure
 
 Meeting on Wednesday 2021-07-28 at 14:15 UTC
 =======================================================
