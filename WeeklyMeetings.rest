@@ -36,7 +36,7 @@ Not hand written, find in ``from packageurl.contrib.django.models import Package
 Dumping import_yielder
 ---------------------------
 - Simply store data source as concrete lists
-- Don't store configuration or last run, maybe we can have better ``Log Importer Runs`` later. Ticket: 
+- Don't store configuration or last run, maybe we can have better ``Log Importer Runs`` later. Ticket: https://github.com/nexB/vulnerablecode/issues/526
 
 Any update on nix tests?
 ---------------------------
