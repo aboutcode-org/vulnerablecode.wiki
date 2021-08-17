@@ -8,12 +8,12 @@ Meeting on Tuesday 2021-08-17 at 14:00 UTC
 =====================================================
 
 Agenda:
-- Decide on the structure of improvers
+    - Decide on the structure of improvers
 
 Participants:
-- @Hritik14
-- @pombredanne
-- @sbs2001
+    - @Hritik14
+    - @pombredanne
+    - @sbs2001
 
 Decide on the structure of improvers
 ---------------------------------------
