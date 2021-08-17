@@ -4,6 +4,56 @@ The time is every Tuesday at 14:00 UTC, 17:30 IST, 15:00 CEST
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
+Meeting on Tuesday 2021-08-17 at 14:00 UTC
+=====================================================
+
+Agenda:
+- Decide on the structure of improvers
+
+Participants:
+- @Hritik14
+- @pombredanne
+- @sbs2001
+
+Decide on the structure of improvers
+---------------------------------------
+
+The importers would now directly insert the Advisories in the database in the following format. Creating database relationships and populating `Vulnerability`, `Packages`, `PackageRelatedVulnerabiliy` etc would be the job of a default improver.
+ 
+```py
+class Advisory(models.Model):
+    date_published = models.DateField()
+    date_collected = models.DateField()
+    source = models.CharField()
+    improved_on = models.DateTimeField()
+    # data would contain a data_source.Advisory
+    data = JSONField()
+
+
+@dataclasses.dataclass(order=True)
+class AdvisoryData:
+    summary: str
+    vulnerability_id: Optional[str] = None
+    fix_packages: List[AffectedPackage] = dataclasses.field(default_factory=list)
+    affected_packages: List[AffectedPackage] = dataclasses.field(default_factory=list)
+    references: List[Reference] = dataclasses.field(default_factory=list)
+
+
+@dataclasses.dataclass(order=True, frozen=True)
+class AffectedPackage:
+    # this package MUST NOT have a version
+    package: PackageURL
+    # the version specifier contains the version scheme as is: semver:>=1,3,4
+    version_specifier: VersionSpecifier
+```
+
+There would be two kinds of improvers
+    - Default improver - Populates the tables and creates concrete relationships mentioned above
+    - Inference generating improvers - These improvers take metrics like time travel and create new relationships with respective confidence scores.
+
+The Advisory model above must never be written by an improver (as of now). It would be a true upstream data source that is populated by the importers and used by the improvers to generate appropriate relationships.
+
+
 Meeting on Tuesday 2021-08-10 at 14:00 UTC
 =====================================================
 
