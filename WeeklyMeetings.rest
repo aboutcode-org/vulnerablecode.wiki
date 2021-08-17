@@ -18,7 +18,7 @@ Participants:
 Decide on the structure of improvers
 ---------------------------------------
 
-The importers would now directly insert the Advisories in the database in the following format. Creating database relationships and populating `Vulnerability`, `Packages`, `PackageRelatedVulnerabiliy` etc would be the job of a default improver.
+The importers would now directly insert the Advisories into the database in the following format. Creating database relationships and populating `Vulnerability`, `Packages`, `PackageRelatedVulnerabiliy` etc would be the job of a default improver.
  
 ```py
 class Advisory(models.Model):
@@ -51,7 +51,7 @@ There would be two kinds of improvers
     - Default improver - Populates the tables and creates concrete relationships mentioned above
     - Inference generating improvers - These improvers take metrics like time travel and create new relationships with respective confidence scores.
 
-The Advisory model above must never be written by an improver (as of now). It would be a true upstream data source that is populated by the importers and used by the improvers to generate appropriate relationships.
+The Advisory model above must never be written by an improver (as of now). It would be a true upstream data that is populated by the importers and used by the improvers to generate appropriate relationships.
 
 
 Meeting on Tuesday 2021-08-10 at 14:00 UTC
