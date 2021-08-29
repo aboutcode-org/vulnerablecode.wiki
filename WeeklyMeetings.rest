@@ -9,6 +9,13 @@ See https://www.timeanddate.com/worldclock/meetingdetails.html?year=2021&month=8
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
+Meeting on Tuesday 2021-08-31 at 14:00 UTC
+=====================================================
+
+Agenda:
+    - Review improvers
+    - Consider adopting the OSV API as alternative output, ticket: https://github.com/nexB/vulnerablecode/issues/540q
+
 Meeting on Tuesday 2021-08-17 at 14:00 UTC
 =====================================================
 
