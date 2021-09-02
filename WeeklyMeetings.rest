@@ -17,6 +17,7 @@ Agenda:
     - Consider adopting the OSV API as alternative output, ticket: https://github.com/nexB/vulnerablecode/issues/540q
     - drf-spectacular vs redoc, ticket: https://github.com/nexB/vulnerablecode/pull/542
     - Decide on a uniform regular time for meetings
+    - Preview RTD before merging (local RTD via docker)
 
 Meeting on Tuesday 2021-08-17 at 14:00 UTC
 =====================================================
