@@ -9,15 +9,45 @@ See https://www.timeanddate.com/worldclock/meetingdetails.html?year=2021&month=8
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
+Meeting on Someday 2021-09-00 at Sometime UTC
+=====================================================
+
+Agenda:
+    - Review improvers
+    - Preview RTD before merging (local RTD via docker)
+
+
 Meeting on Thursday 2021-09-02 at 14:00 UTC
 =====================================================
 
 Agenda:
     - Review improvers
-    - Consider adopting the OSV API as alternative output, ticket: https://github.com/nexB/vulnerablecode/issues/540q
+    - Consider adopting the OSV API as alternative output, ticket: https://github.com/nexB/vulnerablecode/issues/540
     - drf-spectacular vs redoc, ticket: https://github.com/nexB/vulnerablecode/pull/542
     - Decide on a uniform regular time for meetings
     - Preview RTD before merging (local RTD via docker)
+
+Review improvers
+-----------------
+Partial review done, more to come next day
+
+Consider adopting the OSV API as alternative output
+----------------------------------------------------
+Marked as low priority. Let's do it at some later stage.
+
+drf-spectacular vs redoc
+--------------------------
+redoc licensing is a huge mess due to the webpack (for eg: some licenses are not mentioned or enforced properly, http://tartarus.org/~martin/PorterStemmer/js.txt, feross). A detailed review needs to be done and all licenses should be mentioned and enforced explicitly. We should create a ticket about all unknown/unenforced packges and propagate that to upstream.
+
+
+Decide on a uniform regular time for meetings
+------------------------------------------------
+Phlippe is comfortable with  -  before 3pm CET on Tuesday
+
+
+
+
+
 
 Meeting on Tuesday 2021-08-17 at 14:00 UTC
 =====================================================
