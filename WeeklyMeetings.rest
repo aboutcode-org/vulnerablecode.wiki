@@ -9,11 +9,12 @@ See https://www.timeanddate.com/worldclock/meetingdetails.html?year=2021&month=8
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Meeting on Tuesday 2021-09-14 at 14:00 UTC
+Upcoming Meeting on Tuesday 2021-09-14 at 14:00 UTC
 =====================================================
 
 Agenda:
     - Review improvers
+        - VULCOIDS
     - Preview RTD before merging (local RTD via docker)
 
 Meeting on Tuesday 2021-09-07 at 14:00 UTC
