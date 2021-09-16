@@ -13,9 +13,9 @@ Meeting on Thursday 2021-09-14 at 14:00 UTC
 =====================================================
 
 Agenda:
-    - Nginx version notations
+    - Nginx version notations, ticket: https://github.com/nexB/vulnerablecode/issues/553
     - Review improvers
-        - VULCOIDS, ticket: 
+        - VULCOIDS, ticket: https://github.com/nexB/vulnerablecode/issues/552
     - Naming: VersionSpecifer and VersionRange, ticket: https://github.com/nexB/univers/issues/8
     - Preview RTD before merging (local RTD via docker)
 
@@ -39,8 +39,6 @@ Further, `according to Nginx <https://www.nginx.com/blog/nginx-1-16-1-17-release
     - Stable receives fixes for high‑severity bugs, but is not updated with new features. It is denoted by an even number in the second part of the version number, for example 1.16.0.
 
 These information need to be accounted for in the nginx importer.
-
-
 
 Review improvers - VULCOIDS
 -----------------------------
