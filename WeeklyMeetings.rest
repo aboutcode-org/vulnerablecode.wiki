@@ -15,7 +15,7 @@ Meeting on Thursday 2021-09-14 at 14:00 UTC
 Agenda:
     - Nginx version notations
     - Review improvers
-        - VULCOIDS
+        - VULCOIDS, ticket: 
     - Naming: VersionSpecifer and VersionRange, ticket: https://github.com/nexB/univers/issues/8
     - Preview RTD before merging (local RTD via docker)
 
@@ -25,16 +25,18 @@ Participants:
 
 Nginx version notations
 -------------------------
-Hritik contacted Nginx over their mailing list to clarify their notations like ``1.21.0+``. We got the following reply:
-> The 1.21.0+ notation means "1.21.0 and newer", or, more
-> formally, "1.21.0 and derived versions".  This includes all
-> future nginx versions on the mainline branch, and all future
-> stable branches (which aren't yet created).
+Hritik contacted Nginx over their mailing list to clarify their version notations like ``1.21.0+``. We got the following reply:
+
+    The 1.21.0+ notation means "1.21.0 and newer", or, more
+    formally, "1.21.0 and derived versions".  This includes all
+    future nginx versions on the mainline branch, and all future
+    stable branches (which aren't yet created).
 More: https://mailman.nginx.org/pipermail/nginx/2021-September/061039.html
 
-Further, `according to Nginx <https://www.nginx.com/blog/nginx-1-16-1-17-released/>`
->    - Mainline is the active development branch where the latest features and bug fixes get added. It is denoted by an odd number in the second part of the version number, for example 1.17.
->    - Stable receives fixes for high‑severity bugs, but is not updated with new features. It is denoted by an even number in the second part of the version number, for example 1.16.0.
+Further, `according to Nginx <https://www.nginx.com/blog/nginx-1-16-1-17-released/>`_
+
+    - Mainline is the active development branch where the latest features and bug fixes get added. It is denoted by an odd number in the second part of the version number, for example 1.17.
+    - Stable receives fixes for high‑severity bugs, but is not updated with new features. It is denoted by an even number in the second part of the version number, for example 1.16.0.
 
 These information need to be accounted for in the nginx importer.
 
