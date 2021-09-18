@@ -13,12 +13,44 @@ Upcoming Meeting on Someday 2021-09-00 at 14:00 UTC
 =====================================================
 
 Agenda:
-    - Review improvers
     - Naming: VersionSpecifer and VersionRange, ticket: https://github.com/nexB/univers/issues/8
+    - Support http proxies
     - Preview RTD before merging (local RTD via docker)
 
 Participants:
     - Mr. X
+
+Meeting on Friday 2021-09-17 at 09:00 UTC
+=====================================================
+
+Agenda:
+    - Review improvers
+    - Advisory data structure
+    - Support http proxies, `ticket <https://github.com/nexB/vulnerablecode/issues/559>`_
+    - Preview RTD before merging (local RTD via docker)
+
+Participants:
+    - Hritik (@hritik14)
+    - Philippe (@pombredanne)
+
+Review improvers / Advisory data structure
+--------------------------------------------
+Batch processing of advisories needs to be avoided.
+Philippe:
+
+    each Improver has a method to process a single Advisory model instance such as Improver.get_inferences(self, advisory): -> Inference or something like that.
+
+    the framework then iterates on an Improver-provided query set such as Improver.get_interesting_advisories(self): -> QuerySet that has the Advisories it is interested in.
+
+    in the framework, there is an atomic transaction that updates both the Advisory (e.g. date and later a log of improvements with select for update) and whatever is updated or create from the Inference
+
+More: https://github.com/nexB/vulnerablecode/pull/525#issuecomment-921722348
+
+Also, some basic refactoring was discussed.
+
+Support http proxies
+----------------------
+This is not our prime objective right now. We could deal with it after a brief thought. Let's take this up in next session as well.
 
 Meeting on Thursday 2021-09-14 at 14:00 UTC
 =====================================================
