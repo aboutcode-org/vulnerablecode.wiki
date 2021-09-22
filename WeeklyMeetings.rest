@@ -13,12 +13,31 @@ Upcoming Meeting on Someday 2021-09-00 at 14:00 UTC
 =====================================================
 
 Agenda:
-    - Naming: VersionSpecifer and VersionRange, ticket: https://github.com/nexB/univers/issues/8
-    - Support http proxies
-    - Preview RTD before merging (local RTD via docker)
+    - Merging new importer-improver model
 
 Participants:
-    - Mr. X
+    - Philippe (@pombredanne)
+
+
+Meeting on Wednesday 2021-09-18 at 10:45 UTC
+=====================================================
+
+Agenda:
+    - Preview RTD before merging (local RTD via docker)
+    - Merging new importer-improver model
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+
+Merging new importer-improver model
+--------------------------------------
+Hritik is going on a 2 week holiday thus the new model needs to be merged ASAP. We decided to achieve a checkpoint by today and push the latest version for Philippe to improve upon for the time being.
+
+Preview RTD before merging
+-----------------------------
+Pinged Ayan to look into it
+
 
 Meeting on Friday 2021-09-17 at 09:00 UTC
 =====================================================
