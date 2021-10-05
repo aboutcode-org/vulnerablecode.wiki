@@ -13,11 +13,35 @@ Upcoming Meeting on Someday 2021-09-00 at 14:00 UTC
 =====================================================
 
 Agenda:
+    - Hacktoberfest
+    - VulnerableCode
+    - Univers 
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+
+Hacktoberfest
+--------------
+Hritik and Tushar will be setting up the ground for hacktoberfest. Looking for good-first-issues is mostly the task.
+
+VulnerableCode
+----------------
+Nothing significant has changed since the last call. Hritik will carry on with the importer-improver framework.
+
+Univers
+---------
+Philippe is refactoring the codebase. Commits yet to be pushed.
+
+
+Meeting on Tuesday 2021-09-00 at 07:00 UTC
+=====================================================
+
+Agenda:
     - Merging new importer-improver model
 
 Participants:
     - Philippe (@pombredanne)
-
 
 Meeting on Wednesday 2021-09-18 at 10:45 UTC
 =====================================================
