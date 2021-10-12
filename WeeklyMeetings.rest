@@ -14,6 +14,7 @@ Upcoming Meeting on Someday 2021-09-00 at 14:00 UTC
 
 Agenda:
     - Review improvers
+    - Use typing hints rather than `get_` functions (eg: get_interesting_advisories)
     - Hacktoberfest twitter VulnerableCode logo
     - GSoC guest invite - Why do open source
 
