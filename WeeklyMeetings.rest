@@ -14,13 +14,26 @@ Upcoming Meeting on Someday 2021-09-00 at 14:00 UTC
 
 Agenda:
     - Review improvers
-    - Use typing hints rather than `get_` functions (eg: get_interesting_advisories)
     - Hacktoberfest twitter VulnerableCode logo
+    - Univers
     - GSoC guest invite - Why do open source
 
 Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
+
+Review improvers
+------------------
+Do we want OSV Design in the database as well ? How to solve nginx multiple branch problem
+No, we'll carry on with the current model and use the qualifiers in PackageURL to specify the branches, in that way a package in a different branch will essentially be a different package and be displayed accordingly as a fix for that branch type.
+
+Univers
+--------
+More detailed info at https://github.com/nexB/univers/blob/386eb32468c75ecac25ec872ea004b3257962946/VERSION-RANGE-SPEC.rst
+
+GSoC guest invite - Why do open source
+---------------------------------------
+Invitation accepted: https://www.youtube.com/watch?v=VNL8eO6Phj8
 
 Meeting on Tuesday 2021-10-05 at 07:00 UTC
 =====================================================
