@@ -14,15 +14,39 @@ Upcoming Meeting on Someday 2021-10-00 at 14:00 UTC
 
 Agenda:
     - Improver review
-        - Supporting "all versions" in AffectedPackage #571
     - VulnerableCode logo
-    - Univers
 
 Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
 
+Meeting on Saturday 2021-12-04 at 10:30 UTC
+=====================================================
 
+Agenda:
+    - Improver review
+    - Speeding up the importer-improver structure migration
+    - GitHub externships
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+
+Improver review
+------------------
+Quick reference to review is available at https://gist.github.com/Hritik14/d02a2c24a50e0afcaa219cc4bf8abef9
+
+Speeding up the importer-improver structure migration
+--------------------------------------------------------
+Hritik:
+
+ With the framework for importers nearly ready in this structure we can move forward with rewriting other importers like nvd, ubuntu etc. We can also, in parallel, start development for OvalDataSource and GitDataSource
+
+GitHub externships
+-------------------
+Philippe:
+
+ Mail sent to github for inquiry. We'll try to participate as an org.
 
 Meeting on Thursday 2021-10-14 at 12:45 UTC
 =====================================================
