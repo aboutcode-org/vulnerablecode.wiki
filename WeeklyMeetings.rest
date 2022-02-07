@@ -20,6 +20,19 @@ Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
 
+Meeting on Tuesday 2022-02-08 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Clean slate for PRs, missing DCO
+    - VulnerableCode logo
+    - YouTube channel for AboutCode
+    - GSoC Idea list
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+
 Meeting on Saturday 2021-12-04 at 10:30 UTC
 =====================================================
 
