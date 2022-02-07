@@ -28,6 +28,7 @@ Agenda:
     - VulnerableCode logo
     - YouTube channel for AboutCode
     - GSoC Idea list
+    - Meet timings on gitter
 
 Participants:
     - Philippe (@pombredanne)
