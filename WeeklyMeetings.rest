@@ -8,7 +8,7 @@ This is 15:30 IST and 11:00 CET
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Someday 2021-10-00 at 10:00 UTC
+Upcoming Meeting on Someday 2022-02-15 at 10:00 UTC
 =====================================================
 
 Agenda:
@@ -18,6 +18,52 @@ Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
     - You ?
+
+
+Meeting on Tuesday 2022-02-15 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - License in VulnerableCode
+    - Documentation
+    - Management commands
+    - GSoC Idea list
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@TG1999)
+    - Keshav (@keshav-space)
+
+License in VulnerableCode
+----------------------------
+- We should be adding license URL in importers
+- Unknown license identifier: ``LicenseRef-scancode-unknown`` url: https://scancode-licensedb.aboutcode.org/unknown.html
+- License checks can be performed via https://github.com/nexB/license-expression/
+- License expression or identifier: expression is better as it is capable of representing one identifier as well as the combinations
+- Philippe will be sharing new license header for our source code
+
+Documentation
+---------------
+- Add tl;dr in project README
+
+Management commands
+----------------------
+Hritik:
+
+    Having ./manage.py import --list does not make a lot of sense
+
+Philippe:
+
+    Let's use ./manage.py import --list-importers to be more explicit
+
+GSoC Idea list
+---------------
+
+* Decentralized vulnerability upload and share
+* vers implementation in many programming languages
+* Build test suites and fix them for all the versions in univers and vers implementations
+* Ideas from last meet and 2021 Idea list
 
 Meeting on Tuesday 2022-02-08 at 10:00 UTC
 =====================================================
