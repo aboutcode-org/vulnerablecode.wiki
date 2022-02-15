@@ -39,7 +39,7 @@ License in VulnerableCode
 ----------------------------
 - We should be adding license URL in importers
 - Unknown license identifier: ``LicenseRef-scancode-unknown`` url: https://scancode-licensedb.aboutcode.org/unknown.html
-- License checks can be performed via https://github.com/nexB/license-expression/
+- License checks can be performed via https://github.com/nexB/license-expression/ Ticket: https://github.com/nexB/vulnerablecode/issues/629
 - License expression or identifier: expression is better as it is capable of representing one identifier as well as the combinations
 - Philippe will be sharing new license header for our source code
 
