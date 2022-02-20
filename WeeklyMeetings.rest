@@ -13,6 +13,7 @@ Upcoming Meeting on Someday 2022-02-15 at 10:00 UTC
 
 Agenda:
     - License for improvers
+    - Improver type: OSVImprover
     - (Post your agenda in gitter and we'll add it here)
 
 Participants:
