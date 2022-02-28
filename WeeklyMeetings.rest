@@ -12,8 +12,6 @@ Upcoming Meeting on Someday 2022-02-15 at 10:00 UTC
 =====================================================
 
 Agenda:
-    - License for improvers
-    - Improver type: OSVImprover
     - (Post your agenda in gitter and we'll add it here)
 
 Participants:
@@ -21,6 +19,57 @@ Participants:
     - Hritik (@hritik14)
     - You ?
 
+Meeting on Someday 2022-02-22 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - License for improvers
+    - PR Reviews
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+
+Misc
+--------
+
+| Tushar: Review VulnerableCode PR
+| Keshav: Openssl PR, VersionConstraint Class bug, GSoC Proposal
+| Philippe - Principles for ignore and done data, hosting a public instance, sharing vulnerabilities, gsoc project
+| Hritik 
+|   - License improvers: Not required to have a license, as they augment data bits
+|   - Migrate to attrs as discussed: Shouldn't be complex. We should wait until everything is back in shape ie vast majority of importers
+
+Principles for ignoring data
+------------------------------
+
+We have been ignoring a lot of data. It is a catastrophe. Log all failing records. Provide verbose functionality.
+Fail loudly and avoid being smart in importers.
+We would want to keep the raw data for importers stored in our database as well. We need to figure out a proper way to store raw data without duplicates. Ticket:
+Until then, we need to have ``log``model with key fields: importer, date, data, error message, type. The type could also be ``unprocessed_imports``, ``success_imports`` etc. This could be used in a future-dashboard where we can show the errors, success logs etc. Ticket:
+Also, clean and clean migrations from now on should be done.
+
+Hosting a public instance
+---------------------------
+
+After v30.0
+
+GSoC project Ideas
+-------------------
+
+All of them aggregated and will be published on AboutCode page by Philippe.
+
+VersionConstraint Class
+------------------------
+
+A version **constraint** with a star (*) range does not make sense. Other than that, we want to have no constraint (thus VersionConstraint) if all versions are accepted.
+
+GSoC Proposal
+---------------
+
+A list of GSoC proposal possibly in our AbouCode Wiki. To be created by Philippe.
 
 Meeting on Tuesday 2022-02-15 at 10:00 UTC
 =====================================================
