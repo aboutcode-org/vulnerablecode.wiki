@@ -8,7 +8,7 @@ This is 15:30 IST and 11:00 CET
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Someday 2022-02-15 at 10:00 UTC
+Upcoming Meeting on Tuesday 2022-02-00 at 10:00 UTC
 =====================================================
 
 Agenda:
@@ -19,7 +19,26 @@ Participants:
     - Hritik (@hritik14)
     - You ?
 
-Meeting on Someday 2022-02-22 at 10:00 UTC
+
+Meeting on Tuesday 2022-03-01 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - GSoC idea list sorting
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+
+GSoC idea list sorting
+-------------------------
+
+Idea list sorted by priority has been made available at https://github.com/nexB/aboutcode/wiki/GSOC-2022#vulnerablecode-project-ideas-by-priority
+
+
+Meeting on Tuesday 2022-02-22 at 10:00 UTC
 =====================================================
 
 Agenda:
