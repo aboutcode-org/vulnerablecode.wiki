@@ -19,6 +19,36 @@ Participants:
     - Hritik (@hritik14)
     - You ?
 
+Meeting on Tuesday 2022-03-08 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Importers update
+    - Univers
+    - YouTube Channel
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+
+Importers update
+------------------
+
+We want asserts in importers to make it helpful for mypi and log loudly. GitHub importer is on the way by Tushar and Npm Importer by Hritik.
+
+Univers: Openssl
+--------------------
+
+| Openssl License: found Apache license, @keshav-space will create a ticket and add reference to the license
+| PR for Openssl version is on the way at https://github.com/nexB/univers/pull/42
+| Overriding ``__new__`` method is generally not a good idea in univers (in context of the above PR).
+
+YouTube Channel
+--------------------
+
+Pinged @nspsjsu
 
 Meeting on Tuesday 2022-03-01 at 10:00 UTC
 =====================================================
