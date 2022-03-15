@@ -19,6 +19,71 @@ Participants:
     - Hritik (@hritik14)
     - You ?
 
+Meeting on Tuesday 2022-03-15 at 09:00 UTC
+=====================================================
+
+Agenda:
+    - Test cases
+    - Univers: Multiple unimplemented version ranges
+    - GSoC Event Status
+    - GSoC Questions
+    - Fixed version ranges
+    - Status updates of migrations
+    - LFX Event
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Keshav (@keshav-space)
+    - Chaitanya
+
+LFX Event
+----------
+Presentation: Remote + In Person, Pre-recorded
+Q&A With LFX chat
+Time: June
+Promotion: Will begin with time
+Waiting for acceptance
+
+Status updates of migrations
+-------------------------------
+- Npm importer: Working on mutliple fix versions like ``>=3.5.1 <4.0.0 || >=4.1.3 <5.0.0 || >=5.6.1 <6.0.0 || >=6.1.2``
+- GitHub importer: Importer improver are done. In testing phase right now. Doctests for small tests.
+- Issue: Severeal references could be treated as an aliases. There should be improvers which would take references, verify them as valid unique aliases and add them. Ticket: https://github.com/nexB/vulnerablecode/issues/646
+
+Fixed version ranges
+---------------------
+- fix_version and fix_version_range both
+- have one fix_version_range
+- **have advisory_raw_data and improve from there** SELECTED
+
+GSoC
+-----
+Can participants work on multiple projects within the same organization?
+
+    Yes, feel free to have the draft proposal so that we may provide a feedback
+
+GSoC Event Status
+------------------
+- 30 mins presentation
+- slides on introduction
+- record presentation
+- decide dates
+- Blog post with recorded session 
+- Different presenters for each project
+- Create event for the event demo
+
+Philippe will be providing the templates today.
+
+Univers: Multiple unimplemented version ranges
+--------------------------------------------------
+Does anyone want to join the unimplemented version ranges ?
+
+Test Cases
+-----------
+We're lacking a lot of test cases, trying to cover them up. We won't be using async in our codebase.
+
+
 Meeting on Tuesday 2022-03-08 at 10:00 UTC
 =====================================================
 
