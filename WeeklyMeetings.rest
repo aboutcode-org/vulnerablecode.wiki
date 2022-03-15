@@ -39,11 +39,11 @@ Participants:
 
 LFX Event
 ----------
-|Presentation: Remote + In Person, Pre-recorded
-|Q&A With LFX chat
-|Time: June
-|Promotion: Will begin with time
-|Waiting for acceptance
+| Presentation: Remote + In Person, Pre-recorded
+| Q&A With LFX chat
+| Time: June
+| Promotion: Will begin with time
+| Waiting for acceptance
 
 Status updates of migrations
 -------------------------------
