@@ -1,9 +1,7 @@
 We are trying to meeting online using Jitsi once a week.
 Everyone is welcomed!
-
 The time is every Tuesday at 10:00 UTC
-
-This is 15:30 IST and 11:00 CET
+See https://www.timeanddate.com/worldclock/meeting.html to get the time in your timezone.
 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
