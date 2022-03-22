@@ -15,7 +15,40 @@ Agenda:
 Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
-    - You ?
+ 
+
+Meeting on Tuesday 2022-03-22 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Postgres Issue: https://github.com/nexB/vulnerablecode/issues/650
+    - Trimming gourl path
+    - Example proposals
+    - Gitlab Importers
+
+Participants:
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+    - Naashit (@naashit10)
+
+Gitlab Importers
+--------------------
+Just write importer, no improver for now because univers requires a lot of work. Slowly, improver will be written.
+
+Example proposals
+------------------
+Old proposals after the GSoC Video. Meanwhile a project template can be found at: https://github.com/nexB/aboutcode/wiki/GSOC-2022#about-your-project-application
+
+Trimming gourl path
+--------------------
+Needs to be tested and reviewed in the PR.
+
+Postgres Issue
+----------------
+| https://github.com/nexB/vulnerablecode/issues/650
+| We need to look into more alternatives
+
 
 Meeting on Tuesday 2022-03-15 at 09:00 UTC
 =====================================================
