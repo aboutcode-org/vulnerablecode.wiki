@@ -15,7 +15,65 @@ Agenda:
 Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
- 
+
+Meeting on Tuesday 2022-03-29 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - GitLab importing
+    - Nix tests failing
+    - Postgres index issue
+    - Server Deployment
+    - VulnTotal project idea
+    - Univers
+    - GSoC Video
+    - OSV ecosystem
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+    - Ziad (@ziadhany)
+
+OSV ecosystem
+----------------
+There is need to have a special common way to generate a range from OSV. Normally, ecosystems in OSV should map 1-1 with versioning scheme in univers and package type in PackageURLs. The reason being, when OSV was being developed, PackageURL was a part of the discussion.
+
+GSoC Video
+------------
+Philippe will follow up on that and will write a blog post. Also, YouTube channel and the logo.
+
+Black broke Univers
+----------------------
+Made changes by Keshav. `There was a bug in black, which broke all CIs they have issued a fix <https://github.com/psf/black/issues/2964>`_. Thus, updated black.
+
+A periodic CI run of all projects in AboutCode will be a good idea.
+
+In Scancode Toolkit, we have ``gen_requirements.py`` and scripts to download wheels of all requirements packages, these can be shipped along with our projects.
+
+In Scancode Toolkit, we have open ranges on ``setup.cfg`` direct dependencies and then in the requirements, everything is pinned to single version.
+There is a ``configure`` script that provides `pip install --editable`` and use requirement files as a constraint. So, all dependencies are fetched from ``setup.cfg`` and constrained to ``requirements.txt``
+See `here <https://github.com/nexB/scancode-toolkit/blob/7bc0782fdfda9da5dba0500446ff3e8d58623e99/configure#L31>`_
+
+VulnTotal project idea
+------------------------
+One at a time or as batch scanning: One at a time. A few providers are giving limits, so we will have restrictions. There are a few commercial projects that we could compare against eg: copilot.blackducksoftware.com, snyk, https://ossindex.sonatype.org/, gitlab, github, osv
+
+Server Deployment
+-------------------
+Philippe is working on server deployment by 1st week of April for demonstration. We don't want to ever drop the database (again) and redo the whole thing.
+
+Postgres Index issue
+-----------------------
+Added failing test `here <https://github.com/nexB/vulnerablecode/pull/659>`_ and added a `workaround for postgres index issue <https://github.com/nexB/vulnerablecode/pull/653>`_
+
+Nix tests failing
+-------------------
+Have a fast test on nix. We want to have nix.
+
+GitLab imports
+----------------
 
 Meeting on Tuesday 2022-03-22 at 10:00 UTC
 =====================================================
