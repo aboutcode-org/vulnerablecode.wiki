@@ -74,6 +74,7 @@ Have a fast test on nix. We want to have nix.
 
 GitLab imports
 ----------------
+We're using FetchCode for git imports
 
 Meeting on Tuesday 2022-03-22 at 10:00 UTC
 =====================================================
