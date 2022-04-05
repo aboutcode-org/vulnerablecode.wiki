@@ -26,7 +26,6 @@ Agenda:
     - GSoC Proposal Review
 
 Participants:
-    - Philippe (@pombredanne)
     - Hritik (@hritik14)
     - Tushar (@tg1999)
     - Keshav (@keshav-space)
