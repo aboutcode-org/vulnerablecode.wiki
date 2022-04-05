@@ -16,6 +16,41 @@ Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
 
+Meeting on Tuesday 2022-03-05 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Regen
+    - NVD Licence
+    - Map cpe to packageurl
+    - GSoC Proposal Review
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+    - Ziad (@ziadhany)
+
+Regen
+-----
+What is regen in test cases ? Where is the docs ?
+Need to talk to Philippe
+
+Map cpe to packageurl
+-------------------------
+We have ``vulnerablecode/vulnerabilities/management/commands/create_cpe_to_purl_map`` as of now. Need to discover more.
+
+NVD Licence
+------------
+Issue: https://github.com/nexB/vulnerablecode/issues/665
+It was not present earlier as well: https://github.com/nexB/vulnerablecode/blob/ed2131656b1b3030c2f9eb28e25c10dbbedc8e1d/vulnerabilities/importer_yielder.py#L129-L133
+
+GSoC Proposal Review
+----------------------
+Share your proposals at Gitter
+
+
 Meeting on Tuesday 2022-03-29 at 10:00 UTC
 =====================================================
 
