@@ -54,6 +54,7 @@ UI issues and public deployment
 -------------------------------
 - https://github.com/nexB/vulnerablecode/issues/675
 - https://github.com/nexB/vulnerablecode/issues/676
+- https://github.com/nexB/vulnerablecode/issues/695
 
 OpenSSL Issue
 -------------
