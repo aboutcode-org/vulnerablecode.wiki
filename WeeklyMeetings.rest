@@ -16,7 +16,50 @@ Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
 
-Meeting on Tuesday 2022-03-05 at 10:00 UTC
+Meeting on Tuesday 2022-04-12 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Review of Nginx Test PR
+    - Default Improver
+    - Status on Migrations
+    - UI issues
+    - Public Deployment
+    - OpenSSL Issue
+
+Participants:
+    - Philippe (@pombredanne)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+
+Review of Nginx Test PR
+-----------------------
+- Using Testing Env variables like this VULNERABLECODE_REGEN_TEST_FIXTURES=yes pytest -vvs
+- Add License for Nginx Importer
+
+TBD:
+   - Shifting from instance based method for Scoring System to Subclasses https://github.com/nexB/vulnerablecode/issues/694
+   - Move evolve_purl to PackageURL
+   - Creating a VulnerableCode score as an interpretation of the other scoring system
+
+Default Improver
+----------------
+- https://github.com/nexB/vulnerablecode/pull/693
+
+Status on Migrations
+--------------------
+- Updated the status and order on https://github.com/nexB/vulnerablecode/issues/597
+
+UI issues and public deployment 
+-------------------------------
+- https://github.com/nexB/vulnerablecode/issues/675
+- https://github.com/nexB/vulnerablecode/issues/676
+
+OpenSSL Issue
+-------------
+- Beta comes before Official Release but when sorting Beta is coming after Official Release ( need to add tests for this )
+
+Meeting on Tuesday 2022-04-05 at 10:00 UTC
 =====================================================
 
 Agenda:
