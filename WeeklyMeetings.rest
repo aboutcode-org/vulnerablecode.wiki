@@ -16,6 +16,47 @@ Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
 
+Meeting on Tuesday 2022-04-19 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - VULCOID
+    - Design for Improver
+    - LF Submission
+    - OpenSSL PR
+    - Commit Reviews
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+
+VULCOID
+--------
+See: https://github.com/nexB/vulnerablecode/issues/695
+
+Design for Improver
+---------------------
+Improvers are constraining. For eg: Improving reference id to reference URL, improving gity data (not an advisory).
+The problem is with both ``interesting_advisories`` and ``get_inferences`` where both of them expect ``AdvisoryData``
+A condition which checks if this improver runs or not then a handling thing.
+We should receive a QuerySet and do our stuff with this QuerySet.
+TOCTOU conditions are also present, you check at ``interesting_advisories`` and use the value at ``get_inferences``. Could do https://docs.djangoproject.com/en/4.0/ref/models/querysets/#select-for-update to avoid TOCTOU but not in ``interesting_advisories`` but closer where things are going to change
+Current implementation will become a subclass which is a advisory based improver.
+See: https://github.com/nexB/vulnerablecode/issues/701
+
+OpenSSL PR
+-------------
+Need to review: https://github.com/nexB/univers/pull/61
+
+Commit Reviews
+---------------
+https://github.com/nexB/vulnerablecode/pull/693/files#r852942085
+
+Remove ``or []`` from https://github.com/nexB/vulnerablecode/blob/47f6ae62d919fff5094b960c1f56bc0c6b8b4be3/vulnerabilities/improver.py#L69-L74
+
+
 Meeting on Tuesday 2022-04-12 at 10:00 UTC
 =====================================================
 
