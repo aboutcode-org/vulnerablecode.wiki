@@ -15,6 +15,54 @@ Agenda:
 Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
+    - Tushar (@tg1999)
+
+Meeting on Tuesday 2022-04-26 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - UI Changes
+    - PR Reviews on univers: quick reminder
+    - Scoring system docs 
+    - Reference urls
+    - CWE
+    - Improvers redesign
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+    - Ziad (@ziadhany)
+
+UI Changes
+------------
+UI Changes to accomodate the new model were addressed and agreed upon. We want to get a release after the fresh UI, also merging in-flight PRs for importers and improvers in the release could be a plus if possible.
+
+PR Reviews on univers: quick reminder
+--------------------------------------
+Quick reminder to reviem in flight PRs in univers.
+
+Scoring System docs
+---------------------
+What's the difference between cvss3.1 with vector or without.
+See https://www.first.org/cvss/calculator/3.0 and the ticket for more: https://github.com/nexB/vulnerablecode/issues/713
+
+References url
+----------------
+Should we add type for refernence urls? Should it be a list of choices or just a charField. It might help us better categorize references and not leave the upstream data about reference types.
+Philippe suggests having a ``JSONField`` with elements ``nvd:customer-entitlement, osv:fix, osv:web`` might be helpful.
+For more, see: https://github.com/nexB/vulnerablecode/issues/712
+
+CWE
+----
+To implement CWE (categorization) support a system similar to currently implemented ScoringSystem could be used. We are considering CWE, OWASP top 10 and many more categorization/scoring techniques. See ticket comment for more: https://github.com/nexB/vulnerablecode/issues/651#issuecomment-1111549674
+
+Improvers Redesign
+---------------------
+Discussed the current problems with the improver design and a possible solution. There exists TOCTOU problems and non-scalability. Possibility of ``should_run()`` method was also discussed but was not preferred over the other solution. Refer the ticket for more details: https://github.com/nexB/vulnerablecode/issues/701#issuecomment-1111546652
+
+ 
 
 Meeting on Tuesday 2022-04-19 at 10:00 UTC
 =====================================================
