@@ -6,7 +6,7 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2022-02-00 at 10:00 UTC
+Upcoming Meeting on Tuesday 2022-05-10 at 10:00 UTC
 =====================================================
 
 Agenda:
