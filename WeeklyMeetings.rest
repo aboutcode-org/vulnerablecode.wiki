@@ -17,6 +17,47 @@ Participants:
     - Hritik (@hritik14)
     - Tushar (@tg1999)
 
+Meeting on Tuesday 2022-05-03 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - UI Changes
+    - Openssl univers PR
+    - AffectedPackage as a model
+    - PyPI OSV Importer references
+    - Next release
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+    - Ziad (@ziadhany)
+
+API Structure
+-----------
+Issue: https://github.com/nexB/vulnerablecode/issues/714 was discussed briefly. It is not of a high priority task right now.
+
+Openssl univers PR
+--------------------
+PR: https://github.com/nexB/univers/pull/61 The ``__post_init__`` usage for major, minor versions were discussed. (See PR for more)
+
+AffectedPackage as a model
+----------------------------
+We are missing crucial information contained inside ``AffectedPackage`` in ``Advisory`` model. We might need a model specifically for ``AffectedPackage`` so that we may create relations to vulnerabilities and possibly packages based on version ranges. Being tracked in:https://github.com/nexB/vulnerablecode/issues/727 
+
+PyPI OSV Importer references
+----------------------
+Meaningless severities in OSV PyPI references were discovered. We don't want to import anything that does not start with PYSEC in the PyPI OSV importer for now, we'll address rest in OSV and GitHub importer. Do not do random assignments for severites (as done by OSV). See: https://github.com/nexB/vulnerablecode/pull/632#discussion_r863331941
+
+Next release
+-------------
+We need the following fixed before the next release: 
+- endpoints to consume our data
+- sufficient data
+- UI (Can be postponed until next release as well)
+
+
 Meeting on Tuesday 2022-04-26 at 10:00 UTC
 =====================================================
 
