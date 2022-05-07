@@ -44,11 +44,11 @@ PR: https://github.com/nexB/univers/pull/61 The ``__post_init__`` usage for majo
 
 AffectedPackage as a model
 ----------------------------
-We are missing crucial information contained inside ``AffectedPackage`` in ``Advisory`` model. We might need a model specifically for ``AffectedPackage`` so that we may create relations to vulnerabilities and possibly packages based on version ranges. Being tracked in:https://github.com/nexB/vulnerablecode/issues/727 
+We are missing crucial information contained inside ``AffectedPackage`` in ``Advisory`` model. We might need a model specifically for ``AffectedPackage`` so that we may create relations to vulnerabilities and possibly packages based on version ranges. Being tracked in: https://github.com/nexB/vulnerablecode/issues/727 
 
 PyPI OSV Importer references
 ----------------------
-Meaningless severities in OSV PyPI references were discovered. We don't want to import anything that does not start with PYSEC in the PyPI OSV importer for now, we'll address rest in OSV and GitHub importer. Do not do random assignments for severites (as done by OSV). See: https://github.com/nexB/vulnerablecode/pull/632#discussion_r863331941
+Meaningless severities in OSV PyPI references were discovered. We don't want to import anything that does not start with PYSEC in the PyPI OSV importer for now, we'll address rest in OSV and GitHub importer. Do not do random assignments for severites (as done by OSV). See:  https://github.com/nexB/vulnerablecode/pull/632#discussion_r863331941
 
 Next release
 -------------
