@@ -36,7 +36,7 @@ Participants:
 
 API Structure
 -----------
-Issue: https://github.com/nexB/vulnerablecode/issues/714 was discussed briefly. It is not of a high priority task right now.
+Issue: https://github.com/nexB/vulnerablecode/issues/714 was discussed briefly. We used to have something simiar in the past. Need to look that up and see the improvements we can make.
 
 Openssl univers PR
 --------------------
