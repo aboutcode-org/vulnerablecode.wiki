@@ -37,7 +37,8 @@ Participants:
 Release Design
 ------------------
 We need better storage of version ranges.
-Confidence for github and osv are low, for now we may assign 9 (a discount, we'll need to come up with a proper method of assigning confidence). 
+Confidence for github and osv are low, for now we may assign 9 (a discount, we'll need to come up with a proper method of assigning confidence). See ticket: https://github.com/nexB/vulnerablecode/issues/733
+
 **Deadline: End of may for release and make public.**
 
 Targets:
