@@ -38,8 +38,10 @@ Release Design
 ------------------
 We need better storage of version ranges.
 Confidence for github and osv are low, for now we may assign 9 (a discount, we'll need to come up with a proper method of assigning confidence). 
-Deadline: End of may for release and make public.
+**Deadline: End of may for release and make public.**
+
 Targets:
+
 - Fix ziad's PR
 - Run cron job / systemd timer to run importers and improvers. 
 - 632, 719, 723 are good to go for the release
