@@ -6,7 +6,7 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2022-05-10 at 10:00 UTC
+Upcoming Meeting on Tuesday 2022-05-17 at 10:00 UTC
 =====================================================
 
 Agenda:
@@ -24,18 +24,33 @@ Meeting on Tuesday 2022-05-10 at 10:00 UTC
 
 Agenda:
     - Release design
-    - https://github.com/nexB/univers/issues/67 - semver is the way to go, debain and redhat are good to go
-    - I think we have a compressed CSV file containing the fields of the desired Weaknesses related to CWE VIEW: Software Development.
-https://cwe.mitre.org/data/definitions/699.html
-
-https://cwe.mitre.org/data/csv/699.csv.zip
+    - Gitlab version ranges
+    - Findings on CWE
 
 Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
     - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+    - Ziad (@ziadhany)
 
- better storage of version ranges, confidence for github and osv: assign 9 (a discount, we'll need to come up with a proper method of assigning confidence). Deadline: End of may for release and make public. Fix ziad's PR, run cron job / systemd timer to run importers and improvers. 632, 719, 723 are good to go for the release
+Release Design
+------------------
+We need better storage of version ranges.
+Confidence for github and osv are low, for now we may assign 9 (a discount, we'll need to come up with a proper method of assigning confidence). 
+Deadline: End of may for release and make public.
+Targets:
+- Fix ziad's PR
+- Run cron job / systemd timer to run importers and improvers. 
+- 632, 719, 723 are good to go for the release
+
+Gitlab Version ranges
+-------------------------
+https://github.com/nexB/univers/issues/67 - semver is the way to go, debain and redhat are good to go
+
+Findings on CWE
+----------------
+We can use the list of all CWEs for populating our CWE database. See ticket comment: https://github.com/nexB/vulnerablecode/issues/651#issuecomment-1122211176
 
 
 Meeting on Tuesday 2022-05-03 at 10:00 UTC
