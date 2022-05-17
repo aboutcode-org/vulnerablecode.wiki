@@ -16,6 +16,27 @@ Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
     - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+    - Ziad (@ziadhany)
+
+Meeting on Tuesday 2022-05-10 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Release design
+    - https://github.com/nexB/univers/issues/67 - semver is the way to go, debain and redhat are good to go
+    - I think we have a compressed CSV file containing the fields of the desired Weaknesses related to CWE VIEW: Software Development.
+https://cwe.mitre.org/data/definitions/699.html
+
+https://cwe.mitre.org/data/csv/699.csv.zip
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+
+ better storage of version ranges, confidence for github and osv: assign 9 (a discount, we'll need to come up with a proper method of assigning confidence). Deadline: End of may for release and make public. Fix ziad's PR, run cron job / systemd timer to run importers and improvers. 632, 719, 723 are good to go for the release
+
 
 Meeting on Tuesday 2022-05-03 at 10:00 UTC
 =====================================================
