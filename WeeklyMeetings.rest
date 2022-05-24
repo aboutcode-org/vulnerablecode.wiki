@@ -45,7 +45,7 @@ Reference model
 Our reference model needs to be self standing. Also, the severity needs to be detached from reference and should be treated as its own entity. 
 A structure like the following is possible::
        vuln -- Refencce
-     |----Severity --> reference
+           |----Severity --> reference
 
 OSS Summit
 -----------
