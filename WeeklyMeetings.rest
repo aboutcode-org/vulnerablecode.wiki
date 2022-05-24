@@ -6,7 +6,7 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2022-05-17 at 10:00 UTC
+Upcoming Meeting on Tuesday 2022-05-24 at 10:00 UTC
 =====================================================
 
 Agenda:
@@ -18,6 +18,45 @@ Participants:
     - Tushar (@tg1999)
     - Keshav (@keshav-space)
     - Ziad (@ziadhany)
+
+Upcoming Meeting on Tuesday 2022-05-17 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Severity score and CVSS vector
+    - Reference model
+    - OSS Summit
+    - Unstable sort
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+    - Ziad (@ziadhany)
+
+Severity score and CVSS vector
+--------------------------------
+If a CVSS vector is available, we should calculate score from there and store it. If not, then store the score only.
+The following library could come handy while dealing with cvss vectors and scores https://github.com/skontar/cvss
+
+Reference model
+----------------
+Our reference model needs to be self standing. Also, the severity needs to be detached from reference and should be treated as its own entity. 
+A structure like the following is possible::
+       vuln -- Refencce
+     |----Severity --> reference
+
+OSS Summit
+-----------
+We need to schedule a meet for preparing VulnerableCode's presentation for the summit
+
+Unstable sort
+---------------
+unstable sort in case where versions only differ in their build was addressed. More details in the following tickets:
+- https://github.com/rbarrois/python-semanticversion/issues/132
+- https://github.com/nexB/univers/pull/69#issuecomment-1129756631 
+
 
 Meeting on Tuesday 2022-05-10 at 10:00 UTC
 =====================================================
