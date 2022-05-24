@@ -54,6 +54,7 @@ We need to schedule a meet for preparing VulnerableCode's presentation for the s
 Unstable sort
 ---------------
 unstable sort in case where versions only differ in their build was addressed. More details in the following tickets:
+
 - https://github.com/rbarrois/python-semanticversion/issues/132
 - https://github.com/nexB/univers/pull/69#issuecomment-1129756631 
 
