@@ -63,7 +63,7 @@ The NVD Entry (https://nvd.nist.gov/vuln/detail/CVE-2020-5220) points us to othe
 
 `Friendsofphp <https://github.com/FriendsOfPHP/security-advisories/blob/master/sylius/resource-bundle/CVE-2020-5220.yaml>`_ is parsing the advisory in a different way that appears to be inconsistent with the `upstream <https://advisories.gitlab.com/advisory/advpackagist_sylius_resource_bundle_CVE_2020_5220.html>`_ itself. This could make it a potential candidate for VulnTotal.
 
-As the upstream data is not clear by itself, following interpretations were suggested by Philippe:
+As the upstream data is not clear by itself, following interpretations were suggested by Philippe::
 
 	<=1.3.12||>=1.4.0,<=1.4.5||=1.5.0||>=1.6.0,<=1.6.2
 	vers:composer/<=1.3.12|>=1.4.0|<=1.4.5|1.5.0|>=1.6.0|<=1.6.2
