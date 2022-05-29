@@ -52,7 +52,7 @@ Gitlab is making up version ranges, the following range supplied by gitlab in th
 
     "gitlab_native": "<1.3||>=1.3.0
 
-Gitlab also converts these ranges to _English text_ which is more painful than helpful. For the above range, we have the following advisory: https://advisories.gitlab.com/advisory/advpackagist_sylius_resource_bundle_CVE_2020_5220.html
+Gitlab also converts these ranges to __English text__ which is more painful than helpful. For the above range, we have the following advisory: https://advisories.gitlab.com/advisory/advpackagist_sylius_resource_bundle_CVE_2020_5220.html
 
 Upon further investigation, we find that upstream itself is not making any sense with their version range and the representation used https://github.com/Sylius/SyliusResourceBundle/security/advisories/GHSA-8vp7-j5cj-vvm2
 
