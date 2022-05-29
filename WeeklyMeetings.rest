@@ -73,7 +73,7 @@ As the upstream data is not clear by itself, following interpretations were sugg
 
 Though, we cannot be totally certain before confirming. Keshav will be creating a ticket about this on the upstream and will follow up regarding the same.
 
-PS: The semver specs does not consider ``1.3`` as a valid semver. It needs to be coerced ``Version.coerce`` and then ``Version.coerce(1.3) == Version.coerce(1.3.0)``
+PS: The semver specs does not consider ``1.3`` as a valid semver. It needs to be coerced using ``Version.coerce`` and then ``Version.coerce(1.3) == Version.coerce(1.3.0)``
 
 VulnerableCode security issues
 -------------------------------
