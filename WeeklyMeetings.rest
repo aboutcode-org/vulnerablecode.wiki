@@ -6,7 +6,7 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2022-05-24 at 10:00 UTC
+Upcoming Meeting on Tuesday 2022-05-31 at 10:00 UTC
 =====================================================
 
 Agenda:
@@ -18,6 +18,71 @@ Participants:
     - Tushar (@tg1999)
     - Keshav (@keshav-space)
     - Ziad (@ziadhany)
+
+Meeting on Tuesday 2022-05-24 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Welcome GSoC selected students
+    - OSV Importer
+    - Strange GitLab version ranges
+    - VulnerableCode security issues
+    - Need for VulnTotal (rant)
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+    - Ziad (@ziadhany)
+
+Welcome GSoC selected students
+---------------------------------
+We congratulate and welcome this year's Google Summer of Code students - Keshav (@keshav-space) and Ziad (@ziadhany). We will be working towards the respective proposals and set the next milestone for VulnerableCode.
+
+OSV Importer
+-------------
+Tushar is working on importing OSV for github (via https://github.com/github/advisory-database). Ziad will be working on PyPa advisory database (https://github.com/pypa/advisory-database/). It's is expected to be exactly the same db as OSV. We will find out more as we implement. We also need support for different ecosystems.
+
+Strange GitLab version ranges
+--------------------------------
+Keshav observed some test cases failing against `this composer test data <https://github.com/nexB/univers/blob/main/tests/data/composer_gitlab.json#L11852-L11857>`_.
+
+Gitlab is making up version ranges, the following range supplied by gitlab in the aforementioned data make no specific sense:
+
+   "gitlab_native": "<1.3||>=1.3.0
+
+Gitlab also converts these ranges to _English text_ which is more painful than helpful. For the above range, we have the following advisory: https://advisories.gitlab.com/advisory/advpackagist_sylius_resource_bundle_CVE_2020_5220.html
+
+Upon further investigation, we find that upstream itself is not making any sense with their version range and the representation used https://github.com/Sylius/SyliusResourceBundle/security/advisories/GHSA-8vp7-j5cj-vvm2
+
+The NVD Entry (https://nvd.nist.gov/vuln/detail/CVE-2020-5220) points us to other sources:
+
+- Upstream: https://advisories.gitlab.com/advisory/advpackagist_sylius_resource_bundle_CVE_2020_5220.html
+- Friendsofphp: https://github.com/FriendsOfPHP/security-advisories/blob/master/sylius/resource-bundle/CVE-2020-5220.yaml
+
+`Friendsofphp <https://github.com/FriendsOfPHP/security-advisories/blob/master/sylius/resource-bundle/CVE-2020-5220.yaml>`_ is parsing the advisory in a different way that appears to be inconsistent with the `upstream <https://advisories.gitlab.com/advisory/advpackagist_sylius_resource_bundle_CVE_2020_5220.html>`_ itself. This could make it a potential candidate for VulnTotal.
+
+As the upstream data is not clear by itself, following interpretations were suggested by Philippe:
+
+	<=1.3.12||>=1.4.0,<=1.4.5||=1.5.0||>=1.6.0,<=1.6.2
+	vers:composer/<=1.3.12|>=1.4.0|<=1.4.5|1.5.0|>=1.6.0|<=1.6.2
+
+	They might want to say this: 
+	<=1.3.12||>=1.4.0 <=1.4.5||=1.5.0||>=1.6.0 <=1.6.2
+
+Though, we cannot be totally certain before confirming. Keshav will be creating a ticket about this on the upstream and will follow up regarding the same.
+
+PS: The semver specs does not consider ``1.3`` as a valid semver. It needs to be coerced ``Version.coerce`` and then ``Version.coerce(1.3) == Version.coerce(1.3.0)``
+
+VulnerableCode security issues
+-------------------------------
+We need to plan for a private tracker for VulnerableCode security issues. In order to protect downstream from possible threats, security issues will be first taken care of in the private tracker and made public at a later date.
+
+Need for VulnTotal (rant)
+---------------------------
+Of all the datasoures, there's one that's good: The question is which one is the good one ?
+Everyone is making something up. Each of them makes something up slightly differently, you have as  many ranges as there are downstream interpretations. None of them is faithful to the upstream. We have to ensure - at some point of time - not so much notion of confidence but notion of upsteram and downstream. If everyone interprets version ranges at their whim, there's this game in France - it's called The Arab Telephone aka `Chinese Whispers <https://en.wikipedia.org/wiki/Chinese_whispers>` - it's a game for kids - you start in circle and you have to say somethitng to the person next to you and repeat what was said to you when it gets back. The end result is very different than the original sentence. Imagine the problem with large s/w team with 100s of false positives. You have to redo everything, thus we need VulnerableCode and VulnTotal.
 
 Meeting on Tuesday 2022-05-17 at 10:00 UTC
 =====================================================
