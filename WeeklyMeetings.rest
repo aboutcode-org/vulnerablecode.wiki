@@ -45,7 +45,7 @@ Tracking at https://github.com/Sylius/SyliusResourceBundle/issues/455
 
 scoring systems
 ------------------
-We could adopt something like the following for our scoring systems::\
+We could adopt something like the following for our scoring systems::
 
 	scoring_elements = models.CharField(
 	    max_length=100,
