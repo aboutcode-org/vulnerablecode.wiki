@@ -6,7 +6,7 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2022-05-31 at 10:00 UTC
+Upcoming Meeting on Tuesday 2022-05-07 at 10:00 UTC
 =====================================================
 
 Agenda:
@@ -18,6 +18,50 @@ Participants:
     - Tushar (@tg1999)
     - Keshav (@keshav-space)
     - Ziad (@ziadhany)
+
+Upcoming Meeting on Tuesday 2022-05-31 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - VulnerableCode Release
+    - SyliusResourceBundle versioning issues
+    - scoring systems
+    - VulnTotal
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+    - Ziad (@ziadhany)
+
+VulnerableCode Release
+-------------------------
+Planning a release 0.9.0 by the end of this week.
+
+SyliusResourceBundle versioning issues
+------------------------------------------
+Tracking at https://github.com/Sylius/SyliusResourceBundle/issues/455
+
+scoring systems
+------------------
+We could adopt something like the following for our scoring systems::\
+
+	scoring_elements = models.CharField(
+	    max_length=100,
+	    help_text="Supporting scoring elements as a string. "
+		      "For example a CVSS vector or Important, High, Medium, Low. "
+		      "Typically used to compute the value.
+	)
+
+	def save(self, *args, **kwargs):
+	    if not self.value and self.scoring_elements:
+		 self.value = SCORING_SYSTEMS[self.scoring_system].as_score(self.scoring_elements)
+	    super().save(*args, **kwargs)
+
+VulnTotal
+-----------
+Need to schedule a VulnTotal specific meet sometime following week.
 
 Meeting on Tuesday 2022-05-24 at 10:00 UTC
 =====================================================
