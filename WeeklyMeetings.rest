@@ -102,10 +102,10 @@ Upon further investigation, we find that upstream itself is not making any sense
 
 The NVD Entry (https://nvd.nist.gov/vuln/detail/CVE-2020-5220) points us to other sources:
 
-- Upstream: https://advisories.gitlab.com/advisory/advpackagist_sylius_resource_bundle_CVE_2020_5220.html
+- Upstream: https://github.com/Sylius/SyliusResourceBundle/security/advisories/GHSA-8vp7-j5cj-vvm2
 - Friendsofphp: https://github.com/FriendsOfPHP/security-advisories/blob/master/sylius/resource-bundle/CVE-2020-5220.yaml
 
-`Friendsofphp <https://github.com/FriendsOfPHP/security-advisories/blob/master/sylius/resource-bundle/CVE-2020-5220.yaml>`_ is parsing the advisory in a different way that appears to be inconsistent with the `upstream <https://advisories.gitlab.com/advisory/advpackagist_sylius_resource_bundle_CVE_2020_5220.html>`_ itself. This could make it a potential candidate for VulnTotal.
+`Friendsofphp <https://github.com/FriendsOfPHP/security-advisories/blob/master/sylius/resource-bundle/CVE-2020-5220.yaml>`_ is parsing the advisory in a different way that appears to be inconsistent with the `upstream <https://github.com/Sylius/SyliusResourceBundle/security/advisories/GHSA-8vp7-j5cj-vvm2>`_ itself. This could make it a potential candidate for VulnTotal.
 
 As the upstream data is not clear by itself, following interpretations were suggested by Philippe::
 
