@@ -6,6 +6,17 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
+Upcoming Meeting on Tuesday 2022-06-21 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - (Post your agenda in gitter and we'll add it here)
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Ziad (@ziadhany)
 
 Meeting on Tuesday 2022-06-14 at 10:00 UTC
 =====================================================
@@ -48,15 +59,24 @@ Meeting on Tuesday 2022-06-07 at 10:00 UTC
 =====================================================
 
 Agenda:
-    - (Post your agenda in gitter and we'll add it here)
+    - VulnerableCode release
+    - CSV Report
 
 Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
     - Tushar (@tg1999)
-    - Ziad (@ziadhany)
+    - lf32 (@lf32)
 
-Upcoming Meeting on Tuesday 2022-05-31 at 10:00 UTC
+VulnerableCode release
+-----------------------
+Philippe is working on the 0.9.0 release.
+
+CSV Report
+-------------
+Tushar prepared a CSV file to help improve our findings https://github.com/nexB/vulnerablecode/issues/755#issuecomment-1147901429
+
+Meeting on Tuesday 2022-05-31 at 10:00 UTC
 =====================================================
 
 Agenda:
