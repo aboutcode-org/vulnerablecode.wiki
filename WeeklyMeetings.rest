@@ -6,7 +6,45 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2022-06-07 at 10:00 UTC
+
+Meeting on Tuesday 2022-06-14 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Univers PR on semver (Keshav)
+    - Code orgaznition for osv importer (Ziad)
+    - Upcoming release and licensing (Philippe)
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Ziad (@ziadhany)
+
+Discussions:
+
+Keshav
+
+- There is a PR pending in univers, not yet merged
+- we discussed a possible bug in the current PR as the composer version should sort correctly and does not
+- Ziad offered help for setting up a debugger
+- we discussed possible forking of our own semantic version library and a possible generic version implementation
+
+
+
+Ziad
+
+- OSV advisory uses same OSV schema as used in Pysec
+- we discussed how to possibly organize the code using a shared osv.py module and specific importers (like pysec) that use this code. Ziad plans to move existing pysec code there.
+
+
+Philippe
+
+- Working on release
+- Discussing license of the data: CC-BY-SA option
+
+
+Meeting on Tuesday 2022-06-07 at 10:00 UTC
 =====================================================
 
 Agenda:
@@ -16,7 +54,6 @@ Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
     - Tushar (@tg1999)
-    - Keshav (@keshav-space)
     - Ziad (@ziadhany)
 
 Upcoming Meeting on Tuesday 2022-05-31 at 10:00 UTC
