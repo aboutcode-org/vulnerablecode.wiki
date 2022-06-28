@@ -17,6 +17,28 @@ Participants:
     - Hritik (@hritik14)
     - Tushar (@tg1999)
     - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+
+Meeting on Tuesday 2022-06-21 at 10:00 UTC
+=====================================================
+Agenda:
+    - Keshav's PR
+    - Vulnerablecode Release
+    - Importing Android Advisories
+
+Participants:
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+
+Discussions:
+
+Keshav
+- https://github.com/nexB/vulnerablecode/issues/778 reported this for importing data from Android advsiories.
+- https://github.com/nexB/vulnerablecode/pull/777 Initial config for vulnTotal 
+- https://github.com/nexB/univers/pull/75 Refactor gem and make nuget hashable
+
+Tushar
+- Discussed the prep for release https://github.com/nexB/vulnerablecode/pull/776 for 30.0.0rc1   
 
 Meeting on Tuesday 2022-06-14 at 10:00 UTC
 =====================================================
@@ -29,8 +51,8 @@ Agenda:
 Participants:
     - Philippe (@pombredanne)
     - Hritik (@hritik14)
-    - Tushar (@tg1999)
     - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
 
 Discussions:
 
