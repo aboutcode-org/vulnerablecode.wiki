@@ -19,8 +19,39 @@ Participants:
     - Ziad (@ziadhany)
     - Keshav (@keshav-space)
 
+Meeting on Tuesday 2022-06-28 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Keshav's GSoC status
+    - Ziad's GSoC status
+    - Fixed Packages filter in API
+    - Adding URLs for CPEs
+
+Participants:
+    - Tushar (@tg1999)
+    - Keshav (@keshav-space)
+    - Ziad (@ziadhany)
+
+Discussions:
+
+Ziad
+
+- Worked on Pypa Importer and Shared OSV and added support for CWE
+- Will be working on UVI database Importer
+
+Keshav
+
+- Worked on CLI support for VulnTotal and adding tests for OSV
+- Will be working on deps.dev
+
+Tushar
+
+- Added fixed Packages filter in API and URLs for CPEs
+
 Meeting on Tuesday 2022-06-21 at 10:00 UTC
 =====================================================
+
 Agenda:
     - Keshav's PR
     - Vulnerablecode Release
