@@ -19,6 +19,36 @@ Participants:
     - Ziad (@ziadhany)
     - Keshav (@keshav-space)
 
+Meeting on Tuesday 2022-07-12 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Release and Status
+    - CWE
+    - GSD Importer
+    - Change of timing for weekly sync
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+
+Discussions:
+
+Philippe
+
+- Discussed Release 
+- Updated status of importer-improver migration https://github.com/nexB/vulnerablecode/issues/597
+
+Ziad
+
+- Discussed GSD Importer https://github.com/nexB/vulnerablecode/pull/787
+- Discussed CWE integration in Vulnerablecode https://github.com/nexB/vulnerablecode/pull/782 
+
+Tushar
+
+- Change weekly sync time to 15:00 GMT every Tuesday
+
 Meeting on Tuesday 2022-07-05 at 10:00 UTC
 =====================================================
 
