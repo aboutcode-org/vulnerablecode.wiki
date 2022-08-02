@@ -19,6 +19,60 @@ Participants:
     - Ziad (@ziadhany)
     - Keshav (@keshav-space)
 
+Meeting on Tuesday 2022-07-19 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Release Candidate
+    - VulnTotal Status
+    - Ruby Importer PR
+    - New UI
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Hritik (@hritik14)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+    - Dennis Clark (@DennisClark)
+
+Discussions:
+
+Philippe
+
+- Discussed Release Candidate
+- Put DB Dump and change documentation
+- Philippe will refresh the DB and put a weekly scheduler for this
+
+Ziad
+
+- Discussed Ruby Importer PR https://github.com/nexB/vulnerablecode/pull/799
+- Discussed Git Importer
+- Will work on NPM importer
+
+Hritik
+
+- Status on VulnTotal project
+
+Keshav
+
+- Will work on GHSA
+- OSV - problems in deps and osv to convert into purl, will push tests for deps
+- CLI - Need a raw dump
+- GitHub Validator - Need to query by version - Reuse the existing GraphQL query and try to modify the existing query
+
+Dennis
+
+- Scheduling refresh of VCDB
+- Make API more efficient https://github.com/nexB/vulnerablecode/issues/771
+
+John Horan
+
+- Exploring VC and VCIO
+- Worked on a seperate django project
+- Creating a new branch and adapt to current UI, and made a new UI
+
 Meeting on Tuesday 2022-07-12 at 10:00 UTC
 =====================================================
 
