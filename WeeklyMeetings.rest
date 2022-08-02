@@ -19,6 +19,46 @@ Participants:
     - Ziad (@ziadhany)
     - Keshav (@keshav-space)
 
+Meeting on Tuesday 2022-07-26 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Tag Release
+    - API Design
+    - Categorize Version
+    - VulnTotal
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Hritik (@hritik14)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+    - Thomas Druez (@tdruez)
+    - Michael Herzog (@mjherzog)
+
+Discussions:
+
+Philippe
+
+- Tagged a release
+- https://github.com/nexB/vulnerablecode/issues/811
+
+Ziad
+
+- Categorize Versions in NPM Importer
+
+Thomas
+
+API Design Changes
+- For a single PURL - Show full detail about that package (GET)
+- For a list of PURLs - Details to be shown API URL, PURL, IS_VULNERABLE (POST)
+- Version the API
+- Add a search endpoint in API https://github.com/nexB/vulnerablecode/issues/810
+- Add support for bulk search in CPEs https://github.com/nexB/vulnerablecode/issues/808
+- API fixed_packages issues https://github.com/nexB/vulnerablecode/issues/809
+
 Meeting on Tuesday 2022-07-19 at 10:00 UTC
 =====================================================
 
