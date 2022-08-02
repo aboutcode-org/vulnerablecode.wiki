@@ -52,6 +52,7 @@ Ziad
 Thomas
 
 API Design Changes
+
 - For a single PURL - Show full detail about that package (GET)
 - For a list of PURLs - Details to be shown API URL, PURL, IS_VULNERABLE (POST)
 - Version the API
