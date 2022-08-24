@@ -52,6 +52,7 @@ Keshav
 - Discussed PR at univers for refactoring gem and making nuget hashable https://github.com/nexB/univers/pull/75
 
 John
+
 - Working on UI
 - Questions on UI
 - Review on UI
