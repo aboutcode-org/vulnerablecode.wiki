@@ -20,6 +20,38 @@ Participants:
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
 
+Meeting on Tuesday 2022-08-16 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Snyk.io and follow-up questions
+    - GitImporter and parallel run importer
+    - Status on release
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Hritik (@hritik14)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+    - Michael Herzog (@mjherzog)
+
+Discussions:
+
+Philippe
+
+- Quick status on release https://github.com/nexB/vulnerablecode/milestone/4
+
+Ziad
+
+- Discussed parallel run of importers https://github.com/nexB/vulnerablecode/pull/843
+
+Keshav
+
+- Discussed forever malicious packages found in snyk.io for example: https://security.snyk.io/vuln/SNYK-PYTHON-TESTPIPPER-2980411
+
+
 Meeting on Tuesday 2022-08-09 at 10:00 UTC
 =====================================================
 
@@ -46,7 +78,7 @@ Philippe
 
 Ziad
 
-- Discussed share importer PR https://github.com/nexB/vulnerablecode/pull/780
+- Discussed shared importer PR https://github.com/nexB/vulnerablecode/pull/780
 
 Keshav
 
@@ -55,7 +87,6 @@ Keshav
 John
 
 - Working on UI https://github.com/nexB/vulnerablecode/pull/813
-
 
 Meeting on Tuesday 2022-08-02 at 10:00 UTC
 =====================================================
