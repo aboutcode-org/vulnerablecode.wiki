@@ -6,7 +6,7 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2022-07-19 at 15:00 UTC
+Upcoming Meeting on Tuesday 2022-08-30 at 15:00 UTC
 =====================================================
 
 Agenda:
@@ -18,6 +18,38 @@ Participants:
     - Tushar (@tg1999)
     - Ziad (@ziadhany)
     - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+
+Meeting on Tuesday 2022-08-02 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - UI
+    - Git Importer
+    - Status on public release
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Hritik (@hritik14)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+    - Michael Herzog (@mjherzog)
+
+Discussions:
+
+Philippe & Michael
+
+- Identified issues that are needed to be completed for public release here https://github.com/nexB/vulnerablecode/milestone/4 
+
+Ziad
+
+- Discussed refactoring of Git Importer
+
+Keshav
+
+- Discussed PR at univers for refactoring gem and making nuget hashable https://github.com/nexB/univers/pull/75
 
 Meeting on Tuesday 2022-07-26 at 10:00 UTC
 =====================================================
