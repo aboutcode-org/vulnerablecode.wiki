@@ -51,6 +51,11 @@ Keshav
 
 - Discussed PR at univers for refactoring gem and making nuget hashable https://github.com/nexB/univers/pull/75
 
+John
+- Working on UI
+- Questions on UI
+- Review on UI
+
 Meeting on Tuesday 2022-07-26 at 10:00 UTC
 =====================================================
 
