@@ -20,6 +20,44 @@ Participants:
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
 
+Meeting on Tuesday 2022-08-23 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Alias URL
+    - Running profiling for all importers
+    - Rust Importer
+    - Review on status
+    - Issue on affected vs fixed package
+    - Staging Instance
+    - Status on release
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Hritik (@hritik14)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+    - Michael Herzog (@mjherzog)
+
+Discussions:
+
+Philippe
+
+- Quick status on release https://github.com/nexB/vulnerablecode/milestone/4
+- A better way to represent affected vs fixed package https://github.com/nexB/vulnerablecode/issues/863
+- Need a staging instance for reviewing UI PRs
+
+Ziad
+
+- Working on profiling all importers
+- Started work on Rust Importer
+
+Keshav
+
+- VulnTotal planning https://github.com/nexB/vulnerablecode/projects/8
+
 Meeting on Tuesday 2022-08-16 at 10:00 UTC
 =====================================================
 
@@ -50,7 +88,6 @@ Ziad
 Keshav
 
 - Discussed forever malicious packages found in snyk.io for example: https://security.snyk.io/vuln/SNYK-PYTHON-TESTPIPPER-2980411
-
 
 Meeting on Tuesday 2022-08-09 at 10:00 UTC
 =====================================================
