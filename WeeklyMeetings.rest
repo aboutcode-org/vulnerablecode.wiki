@@ -1,12 +1,12 @@
 We are trying to meeting online using Jitsi once a week.
 Everyone is welcomed!
-The time is every Tuesday at 10:00 UTC
+The time is every Tuesday at 15:00 UTC
 See https://www.timeanddate.com/worldclock/meeting.html to get the time in your timezone.
 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2022-08-30 at 15:00 UTC
+Upcoming Meeting on Tuesday 2022-09-27 at 15:00 UTC
 =====================================================
 
 Agenda:
@@ -20,7 +20,33 @@ Participants:
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
 
-Meeting on Tuesday 2022-08-30 at 10:00 UTC
+Meeting on Tuesday 2022-09-06 at 15:00 UTC
+=====================================================
+
+Agenda:
+    - UI Review
+    - Release Status
+    - VCID
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+
+Discussions:
+
+Philippe
+
+- Status on release https://github.com/nexB/vulnerablecode/milestone/4
+- Discussed UI improvements done here in https://github.com/nexB/vulnerablecode/pull/894
+
+Tushar
+
+- Working on migrating from VULCOID to VCID https://github.com/nexB/vulnerablecode/pull/896
+
+Meeting on Tuesday 2022-08-30 at 15:00 UTC
 =====================================================
 
 Agenda:
@@ -52,7 +78,7 @@ Dennis
 
 - Better way to represent Vulnerability Severity https://github.com/nexB/vulnerablecode/issues/889
 
-Meeting on Tuesday 2022-08-23 at 10:00 UTC
+Meeting on Tuesday 2022-08-23 at 15:00 UTC
 =====================================================
 
 Agenda:
@@ -90,7 +116,7 @@ Keshav
 
 - VulnTotal planning https://github.com/nexB/vulnerablecode/projects/8
 
-Meeting on Tuesday 2022-08-16 at 10:00 UTC
+Meeting on Tuesday 2022-08-16 at 15:00 UTC
 =====================================================
 
 Agenda:
@@ -121,7 +147,7 @@ Keshav
 
 - Discussed forever malicious packages found in snyk.io for example: https://security.snyk.io/vuln/SNYK-PYTHON-TESTPIPPER-2980411
 
-Meeting on Tuesday 2022-08-09 at 10:00 UTC
+Meeting on Tuesday 2022-08-09 at 15:00 UTC
 =====================================================
 
 Agenda:
@@ -157,7 +183,7 @@ John
 
 - Working on UI https://github.com/nexB/vulnerablecode/pull/813
 
-Meeting on Tuesday 2022-08-02 at 10:00 UTC
+Meeting on Tuesday 2022-08-02 at 15:00 UTC
 =====================================================
 
 Agenda:
@@ -194,7 +220,7 @@ John
 - Questions on UI
 - Review on UI
 
-Meeting on Tuesday 2022-07-26 at 10:00 UTC
+Meeting on Tuesday 2022-07-26 at 15:00 UTC
 =====================================================
 
 Agenda:
@@ -235,7 +261,7 @@ API Design Changes
 - Add support for bulk search in CPEs https://github.com/nexB/vulnerablecode/issues/808
 - API fixed_packages issues https://github.com/nexB/vulnerablecode/issues/809
 
-Meeting on Tuesday 2022-07-19 at 10:00 UTC
+Meeting on Tuesday 2022-07-19 at 15:00 UTC
 =====================================================
 
 Agenda:
