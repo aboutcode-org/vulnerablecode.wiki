@@ -20,6 +20,34 @@ Participants:
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
 
+Meeting on Tuesday 2022-09-13 at 15:00 UTC
+=====================================================
+
+Agenda:
+    - CWE and CVSS
+    - Re-discussed Vulnerability Severity
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+
+Discussions:
+
+Ziad
+
+- Forked CWE repo from https://github.com/Julian-Nash/cwe here https://github.com/nexB/cwe2 since we didn't get any update here https://github.com/Julian-Nash/cwe/issues/4
+
+Dennis
+
+- Ziad is working on this https://github.com/nexB/vulnerablecode/issues/889
+
+Tushar
+
+- Working on issues related to release https://github.com/nexB/vulnerablecode/pull/898, https://github.com/nexB/vulnerablecode/pull/899
+
 Meeting on Tuesday 2022-09-06 at 15:00 UTC
 =====================================================
 
