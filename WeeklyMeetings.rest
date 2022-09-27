@@ -20,6 +20,38 @@ Participants:
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
 
+Meeting on Tuesday 2022-08-30 at 10:00 UTC
+=====================================================
+
+Agenda:
+    - Changes in VulnTotal CLI
+    - Threading in VulnTotal
+    - Next steps and priority for UI
+    - Release Status
+    - Better way to represent Vulnerability Severity
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+
+Discussions:
+
+Philippe
+
+- Status on release https://github.com/nexB/vulnerablecode/milestone/4
+
+Keshav
+
+- VulnTotal CLI PR discussion https://github.com/nexB/vulnerablecode/pull/801
+- Discussed that we will not be using threading in VulnTotal for now.
+
+Dennis
+
+- Better way to represent Vulnerability Severity https://github.com/nexB/vulnerablecode/issues/889
+
 Meeting on Tuesday 2022-08-23 at 10:00 UTC
 =====================================================
 
