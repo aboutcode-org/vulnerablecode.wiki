@@ -20,13 +20,36 @@ Participants:
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
 
+Meeting on Tuesday 2022-10-11 at 15:00 UTC
+=====================================================
+
+Agenda:
+    - Importers with no declared license
+    - Milestone v31
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+
+Discussions:
+
+John
+
+- Will be using "LicenseRef-scancode-unknown" as spdx license expression, when there is no declared license associated with any importer.
+
+Philippe
+
+- Discussed milestone v31.0 https://github.com/nexB/vulnerablecode/milestone/5
+
 Meeting on Tuesday 2022-10-04 at 15:00 UTC
 =====================================================
 
 Agenda:
     - Testing Git Importer
     - CWE and CVSS
-    - 
 
 Participants:
     - Tushar (@tg1999)
