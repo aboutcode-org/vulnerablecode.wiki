@@ -20,6 +20,30 @@ Participants:
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
 
+Meeting on Tuesday 2022-10-18 at 15:00 UTC
+=====================================================
+
+Agenda:
+    - Discussed all PRs
+    - Fix vulnerability lookup
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+
+Discussions:
+
+Tushar
+
+- Reviewed all open PRs and marked the status Draft wherever it was required and closed some redundant PRs and also merged some PRs.
+
+Philippe
+
+- Fixing vulnerability lookup and also make the vulnerability searching faster https://github.com/nexB/vulnerablecode/pull/955.
+
 Meeting on Tuesday 2022-10-11 at 15:00 UTC
 =====================================================
 
