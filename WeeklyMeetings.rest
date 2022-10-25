@@ -20,6 +20,30 @@ Participants:
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
 
+Meeting on Tuesday 2022-09-20 at 15:00 UTC
+=====================================================
+
+Agenda:
+    - Ziad pending PRs
+    - Python2JS
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+
+Discussions:
+
+Ziad
+
+- Provided order for merging pending PRs https://github.com/nexB/vulnerablecode/issues/925
+
+Keshav
+
+- Discussed how we can add VulnTotal in browser using Python2JS.
+
 Meeting on Tuesday 2022-09-13 at 15:00 UTC
 =====================================================
 
@@ -42,7 +66,7 @@ Ziad
 
 Dennis
 
-- Ziad is working on this https://github.com/nexB/vulnerablecode/issues/889
+- Brought up https://github.com/nexB/vulnerablecode/issues/889 and Ziad is working on this.
 
 Tushar
 
