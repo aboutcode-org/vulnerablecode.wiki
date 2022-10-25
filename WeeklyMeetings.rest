@@ -20,6 +20,37 @@ Participants:
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
 
+Meeting on Tuesday 2022-10-04 at 15:00 UTC
+=====================================================
+
+Agenda:
+    - Testing Git Importer
+    - CWE and CVSS
+    - 
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+
+Discussions:
+
+Tushar
+
+- We released v30.0.0, all issues are completed https://github.com/nexB/vulnerablecode/milestone/4. 
+  https://github.com/nexB/vulnerablecode/releases/tag/v30.0.0 
+
+John
+
+- John made some progress in migrating ArchLinux Importer https://github.com/nexB/vulnerablecode/pull/935
+
+Ziad
+
+- Working on merging latest skeleton in cwe2 https://github.com/nexB/cwe2/pull/2.
+- Writing migrations for calcualating cvss score from vector https://github.com/nexB/vulnerablecode/pull/747.
+
 Meeting on Tuesday 2022-09-27 at 15:00 UTC
 =====================================================
 
