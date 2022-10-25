@@ -6,7 +6,7 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2022-09-27 at 15:00 UTC
+Upcoming Meeting on Tuesday 2022-10-25 at 15:00 UTC
 =====================================================
 
 Agenda:
@@ -19,6 +19,30 @@ Participants:
     - Ziad (@ziadhany)
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
+
+Meeting on Tuesday 2022-09-27 at 15:00 UTC
+=====================================================
+
+Agenda:
+    - v30.0.0
+    - ArchLinux Importer
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+
+Discussions:
+
+Tushar
+
+- All pending issues for milestone v30.0.0 are completed https://github.com/nexB/vulnerablecode/milestone/4 and will be released soon. 
+
+John
+
+- John picked up migration of ArchLinux Importer.
 
 Meeting on Tuesday 2022-09-20 at 15:00 UTC
 =====================================================
