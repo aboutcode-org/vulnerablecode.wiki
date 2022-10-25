@@ -19,6 +19,7 @@ Participants:
     - Ziad (@ziadhany)
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
+    - Dennis M. Clark
 
 Meeting on Tuesday 2022-10-18 at 15:00 UTC
 =====================================================
