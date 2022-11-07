@@ -19,7 +19,40 @@ Participants:
     - Ziad (@ziadhany)
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
-    - Dennis M. Clark
+    - Dennis M. Clark (@DennisClark)
+
+Meeting on Tuesday 2022-11-01 at 15:00 UTC
+=====================================================
+
+Agenda:
+    - Namespace for postgres importer
+    - Improve swap function for CVSS
+    - A comment over current progress
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+    - Dennis M. Clark (@DennisClark)
+    - Michael Herzog (@mjherzog)
+
+Discussions:
+
+John
+
+- Do we need namespace for postgres importer?
+- Philippe replied: We don't need a namespace for postgres importer, but we need to specify a type for postgres https://github.com/nexB/vulnerablecode/issues/990
+
+Dennis
+
+- Needed a comment from Philippe over current status of VCIO.
+- Comment from Philippe: We are very near to a public release. 
+
+Ziad
+
+- Discussed CVSS swap function, will have a session with Philippe to discuss it further.
 
 Meeting on Tuesday 2022-10-25 at 15:00 UTC
 =====================================================
