@@ -6,7 +6,7 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2022-11-08 at 16:00 UTC
+Upcoming Meeting on Tuesday 2022-11-15 at 16:00 UTC
 =====================================================
 
 Agenda:
@@ -20,6 +20,36 @@ Participants:
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
     - Dennis M. Clark (@DennisClark)
+
+Meeting on Tuesday 2022-11-08 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - Update on public vulnerablecode instance
+    - Forever vulnerable packages
+    - Ruby Importer
+    - Milestone 31 review
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+    - Dennis M. Clark (@DennisClark)
+    - Michael Herzog (@mjherzog)
+
+Discussions:
+
+Philippe
+
+- It may be released by today
+- Manually enter forever vulnerable packages wherever we can collect it from.
+- Collect advisories that have inaccurate data and store them manually. 
+
+Ziad
+
+- Discussed Ruby Importer https://github.com/rubysec/ruby-advisory-db/blob/master/rubies/ruby/CVE-2022-28738.yml . We will store inverted of fixed version ranges.
 
 Meeting on Tuesday 2022-11-01 at 15:00 UTC
 =====================================================
