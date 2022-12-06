@@ -21,6 +21,41 @@ Participants:
     - John M. Horan (@johnmhoran)
     - Dennis M. Clark (@DennisClark)
 
+Meeting on Tuesday 2022-12-06 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - Apache Kafka follow-up questions
+    - UI for CWE
+    - Ingesting CWEs
+    - Problem of conflicting advisories
+    - Ingesting advisories that don't have identifiable purls
+
+Participants:
+    - Philippe (@pombredanne)
+    - Tushar (@tg1999)
+    - Ziad (@ziadhany)
+    - John M. Horan (@johnmhoran)
+    - Dennis M. Clark (@DennisClark)
+
+Philippe
+
+- We found 2 datasources NVD and Github which were reporting different affected version ranges for same vulnerability
+- Solution: store the source of advisory with the package-vulnerability relation, add some vulnerability clarity scoring.
+
+John
+
+- Discussing different type of version ranges found in Apache Kafka
+
+Ziad
+
+- Ingesting CWE data through NVD importer and modify improver to store CWEs.
+
+Tushar
+
+- CISA provides https://www.cisa.gov/known-exploited-vulnerabilities-catalog and these products can't be identified as a purl, how should we store them ?
+- Solution: We should store them as a reference
+
 Meeting on Tuesday 2022-11-29 at 16:00 UTC
 =====================================================
 
