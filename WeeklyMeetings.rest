@@ -6,7 +6,7 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2022-11-15 at 16:00 UTC
+Upcoming Meeting on Tuesday 2022-12-06 at 16:00 UTC
 =====================================================
 
 Agenda:
@@ -20,6 +20,58 @@ Participants:
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
     - Dennis M. Clark (@DennisClark)
+
+Meeting on Tuesday 2022-11-29 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - Follow up issues on Apache HTTPD importer
+    - Review on 597
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - John M. Horan (@johnmhoran)
+    - Dennis M. Clark (@DennisClark)
+
+Discussions:
+
+John
+
+- Discussed issues https://github.com/nexB/vulnerablecode/issues/1018, https://github.com/nexB/vulnerablecode/issues/1019 and https://github.com/nexB/vulnerablecode/issues/1020.
+
+Philippe
+
+- Status review on https://github.com/nexB/vulnerablecode/issues/597.
+
+Meeting on Tuesday 2022-11-22 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - Model changes to accomodate CWE
+    - Status on PRs
+    - Questions related to Apache HTTPD
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - John M. Horan (@johnmhoran)
+    - Dennis M. Clark (@DennisClark)
+
+Discussions:
+
+John
+
+- Suggested his approach to add fixed version from the Apache HTTPD advisory data and asked some clarifying questions regarding the comparators used.
+
+Ziad
+
+- Asked how can we add CWE field in the VCIO models.
+
+Philippe
+
+- Quick status on pending PRs.
 
 Meeting on Tuesday 2022-11-15 at 16:00 UTC
 =====================================================
