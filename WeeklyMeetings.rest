@@ -21,6 +21,30 @@ Participants:
     - John M. Horan (@johnmhoran)
     - Dennis M. Clark (@DennisClark)
 
+Meeting on Tuesday 2022-11-15 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - Apache Httpd importer
+    - Releasing CWE 2 library
+
+Participants:
+    - Tushar (@tg1999)
+    - Philippe Ombredanne (@pombredanne)
+    - Ziad (@ziadhany)
+    - John M. Horan (@johnmhoran)
+    - Dennis M. Clark (@DennisClark)
+
+Discussions:
+
+John
+
+- Continuing his work on migrating the Apache HTTPD importer.
+
+Ziad
+
+- Needs CWE2 library to be released so he can continue https://github.com/nexB/vulnerablecode/pull/782.
+
 Meeting on Tuesday 2022-11-08 at 16:00 UTC
 =====================================================
 
@@ -43,7 +67,7 @@ Discussions:
 
 Philippe
 
-- It may be released by today
+- Public instance may be released by today
 - Manually enter forever vulnerable packages wherever we can collect it from.
 - Collect advisories that have inaccurate data and store them manually. 
 
