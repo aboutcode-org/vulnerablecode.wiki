@@ -6,7 +6,53 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2022-12-13 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-01-03 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - (Post your agenda in gitter and we'll add it here)
+
+
+
+Meeting on Tuesday 2022-12-27 at 16:00 UTC
+=====================================================
+
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+Agenda:
+
+Ziad:
+ - question on cwe2 issue #4 wrt. cwe 399 which does not exists in the download from MITRE.
+   The upstream page even states that this is deprecated and should not be used. 
+ - importlib.resources usage for cwe2 data file loading
+
+Hritik
+ - There is new PR to validate link typos in the CI that needs approval
+
+Tushar
+ - licensing issues with importer for "suse scores", and "ubuntu: need to reach out to respective security teams
+ - suse license was changed for CVRF to CC-BY
+ - ubuntu license may be GPL which is not practical for data
+
+Keshav:
+ - nothing special to bring up.
+
+John:
+ - working on the Tomcat importer migration, wrestling with the HTML structure of Tomcat data
+
+Philippe
+ - The "packaging" library issue (that led to packvers creation) may mean that we need to vendor some libraries to avoid these issues. 
+
+
+
+
+Meeting on Tuesday 2022-12-13 at 16:00 UTC
 =====================================================
 
 Agenda:
