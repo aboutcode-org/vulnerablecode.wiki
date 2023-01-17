@@ -31,13 +31,13 @@ Participants:
     - Dennis M. Clark (@DennisClark)
 
 Philippe:
-- Planning to publish a defensive publication using activity-pub with vulnerablecode data.
+    - Planning to publish a defensive publication using activity-pub with vulnerablecode data.
 
 John:
-- We should have support for deduping version constraints in univers.
+    - We should have support for deduping version constraints in univers.
 
 Keshav:
-- Discrepancy in redhat data discovered through vulntotal.
+    - Discrepancy in redhat data discovered through vulntotal.
 
 Meeting on Tuesday 2022-01-03 at 16:00 UTC
 =====================================================
@@ -56,10 +56,10 @@ Participants:
     - Dennis M. Clark (@DennisClark)
 
 Tushar:
-- Reviewed status on #597.
+    - Reviewed status on #597.
 
 John
-- Follow-up questions by John on Apache Tomcat importer.
+    - Follow-up questions by John on Apache Tomcat importer.
 
 
 Meeting on Tuesday 2022-12-27 at 16:00 UTC
@@ -114,8 +114,11 @@ Participants:
     - John M. Horan (@johnmhoran)
     - Dennis M. Clark (@DennisClark)
 
+John:
+ - Discussing the structure of apache tomcat data.
 
-
+Ziad:
+- Discussing his progress and follow-up question on CWE.
 
 Meeting on Tuesday 2022-12-13 at 16:00 UTC
 =====================================================
