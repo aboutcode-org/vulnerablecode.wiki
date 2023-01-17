@@ -118,7 +118,7 @@ John:
  - Discussing the structure of apache tomcat data.
 
 Ziad:
-- Discussing his progress and follow-up question on CWE.
+ - Discussing his progress and follow-up question on CWE.
 
 Meeting on Tuesday 2022-12-13 at 16:00 UTC
 =====================================================
@@ -138,13 +138,13 @@ Participants:
     - Dennis M. Clark (@DennisClark)
 
 Philippe:
-- We have two advisories from different sources that tell different ranges for a package, we should add advisory scoring.
+ - We have two advisories from different sources that tell different ranges for a package, we should add advisory scoring.
 
 Ziad:
-- Discussing progress in CWE.
+ - Discussing progress in CWE.
 
 John:
-- Follow up questions on apache kafka and httpd.
+ - Follow up questions on apache kafka and httpd.
 
 Meeting on Tuesday 2022-12-06 at 16:00 UTC
 =====================================================
