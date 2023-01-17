@@ -6,12 +6,60 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-01-03 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-01-17 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
 
+
+Meeting on Tuesday 2022-01-10 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - Deduping constraints in version range
+    - VulnTotal
+    - Defensive publication using ActivityPub
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+    - Dennis M. Clark (@DennisClark)
+
+Philippe:
+- Planning to publish a defensive publication using activity-pub with vulnerablecode data.
+
+John:
+- We should have support for deduping version constraints in univers.
+
+Keshav:
+- Discrepancy in redhat data discovered through vulntotal.
+
+Meeting on Tuesday 2022-01-03 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - Apache Tomcat
+    - Status on current progress
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+    - Dennis M. Clark (@DennisClark)
+
+Tushar:
+- Reviewed status on #597.
+
+John
+- Follow-up questions by John on Apache Tomcat importer.
 
 
 Meeting on Tuesday 2022-12-27 at 16:00 UTC
@@ -50,13 +98,12 @@ Philippe
  - The "packaging" library issue (that led to packvers creation) may mean that we need to vendor some libraries to avoid these issues. 
 
 
-
-
-Meeting on Tuesday 2022-12-13 at 16:00 UTC
+Meeting on Tuesday 2022-12-20 at 16:00 UTC
 =====================================================
 
 Agenda:
-    - (Post your agenda in gitter and we'll add it here)
+    - Apache Tomcat and CVE entries
+    - CWE
 
 Participants:
     - Philippe (@pombredanne)
@@ -66,6 +113,35 @@ Participants:
     - Keshav (@keshav-space)
     - John M. Horan (@johnmhoran)
     - Dennis M. Clark (@DennisClark)
+
+
+
+
+Meeting on Tuesday 2022-12-13 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - Apache HTTPD and Kafka
+    - CWE
+    - Conflicting advisories
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+    - Dennis M. Clark (@DennisClark)
+
+Philippe:
+- We have two advisories from different sources that tell different ranges for a package, we should add advisory scoring.
+
+Ziad:
+- Discussing progress in CWE.
+
+John:
+- Follow up questions on apache kafka and httpd.
 
 Meeting on Tuesday 2022-12-06 at 16:00 UTC
 =====================================================
