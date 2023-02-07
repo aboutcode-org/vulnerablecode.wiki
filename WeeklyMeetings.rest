@@ -6,13 +6,13 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-01-17 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-02-14 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
 
-Meeting on Tuesday 2022-02-07 at 16:00 UTC
+Meeting on Tuesday 2023-02-07 at 16:00 UTC
 =====================================================
 
 Agenda:
@@ -38,7 +38,7 @@ Tushar:
 Philippe:
    - Discussed talking about Vulnerablecode and vulntotal in https://www.openchainproject.org/news/2023/01/16/openchain-automation-case-study-7-2023-02-07 
 
-Meeting on Tuesday 2022-01-24 at 16:00 UTC
+Meeting on Tuesday 2023-01-24 at 16:00 UTC
 =====================================================
 
 Agenda:
@@ -74,7 +74,7 @@ OpenSSL 1.0.2g  1 Mar 2016
 ```
 
 
-Meeting on Tuesday 2022-01-17 at 16:00 UTC
+Meeting on Tuesday 2023-01-17 at 16:00 UTC
 =====================================================
 
 Agenda:
@@ -100,7 +100,7 @@ John:
 Hritik:
     - Added a PR to add tests for improvers https://github.com/nexB/vulnerablecode/pull/1081.
 
-Meeting on Tuesday 2022-01-10 at 16:00 UTC
+Meeting on Tuesday 2023-01-10 at 16:00 UTC
 =====================================================
 
 Agenda:
@@ -126,7 +126,7 @@ John:
 Keshav:
     - Discrepancy in redhat data discovered through vulntotal.
 
-Meeting on Tuesday 2022-01-03 at 16:00 UTC
+Meeting on Tuesday 2023-01-03 at 16:00 UTC
 =====================================================
 
 Agenda:
