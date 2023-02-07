@@ -12,6 +12,31 @@ Upcoming Meeting on Tuesday 2023-01-17 at 16:00 UTC
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
 
+Meeting on Tuesday 2022-02-07 at 16:00 UTC
+=====================================================
+
+Agenda:
+   - OSV
+   - GSD
+   - CWE API
+   - Improvers
+   - Vulnerablecode Token
+   - Status
+
+Ziad:
+   - Will research how he can get the list of categories for CWE.
+   - What to provide in data when name and description are not present for a CWE.
+   - GSD data format.
+   - Bug in univers gem version.
+
+Hritik:
+   - https://github.com/nexB/vulnerablecode/issues/701 improving improvers
+
+Tushar:
+   - Status on milestone v32.0.0
+
+Philippe:
+   - Discussed talking about Vulnerablecode and vulntotal in https://www.openchainproject.org/news/2023/01/16/openchain-automation-case-study-7-2023-02-07 
 
 Meeting on Tuesday 2022-01-24 at 16:00 UTC
 =====================================================
