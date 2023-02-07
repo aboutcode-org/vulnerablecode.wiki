@@ -13,6 +13,68 @@ Agenda:
     - (Post your agenda in gitter and we'll add it here)
 
 
+Meeting on Tuesday 2022-01-24 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - OVAL XML
+    - GSOC Ideas
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+    - Dennis M. Clark (@DennisClark)
+
+John:
+    - Discussing the data format of OVAL.
+
+Dennis:
+   - https://oval.cisecurity.org/repository/download an OVAL catalog of sorts
+
+Tushar:
+    - Discussion of GSoC Ideas.
+    - Adding heuristics to do static vulnerability scans.
+
+Philippe:
+    - Using something like this to get versions of packages to do static vulnerability scanning.
+```
+$ openssl version
+OpenSSL 1.0.2g  1 Mar 2016
+$ strings `which openssl` | grep "OpenSSL 1.0.2g  1 Mar 2016"
+OpenSSL 1.0.2g  1 Mar 2016
+```
+
+
+Meeting on Tuesday 2022-01-17 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - Questions on SUSE
+    - Tests and Confidence in improvers
+    - CWE
+
+Participants:
+    - Philippe (@pombredanne)
+    - Hritik (@hritik14)
+    - Tushar (@tg1999)
+    - Ziad (@ziadhany)
+    - Keshav (@keshav-space)
+    - John M. Horan (@johnmhoran)
+    - Dennis M. Clark (@DennisClark)
+
+Ziad:
+    - Discussed the PR opened in CWE https://github.com/nexB/cwe2/pull/5.
+
+John:
+    - Discussed how SUSE OVAL data is different from pre-existing OVAL data that vulnerablecode parse at the moment and changes needed in code to accommodate the changes in data.
+
+Hritik:
+    - Added a PR to add tests for improvers https://github.com/nexB/vulnerablecode/pull/1081.
+
 Meeting on Tuesday 2022-01-10 at 16:00 UTC
 =====================================================
 
