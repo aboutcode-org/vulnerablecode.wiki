@@ -6,11 +6,32 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-02-14 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-02-21 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+
+Meeting on Tuesday 2023-02-14 at 16:00 UTC
+=====================================================
+
+Agenda:
+  - Vulnerablecode Data
+  - Goals and planning
+  - CWE
+
+Hritik:
+    - Presented the report of the data and told various data sources which we can include in vulnerablecode.
+
+Philippe:
+    - Presented future ideas and future goals for vulnerablecode https://github.com/nexB/vulnerablecode/issues/1129.
+
+Tushar:
+   - Collect data from dependabot https://github.com/nexB/vulnerablecode/issues/1130.
+
+Ziad:
+   - Discusses the CWE PR 
 
 Meeting on Tuesday 2023-02-07 at 16:00 UTC
 =====================================================
