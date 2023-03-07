@@ -6,11 +6,28 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-02-21 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-03-07 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+Meeting on Tuesday 2023-02-21 at 16:00 UTC
+=====================================================
+
+Agenda:
+  - normalizing the version ranges using spans
+  - Conan version
+  - extracting vulnerabilities from nuget API
+
+Keshav:
+  - Discussed approach to normalize version ranges using Span and also discusses how we can convert these spans into vers.
+
+John:
+ - Discussed the conan support in univers.
+
+Philippe:
+ - Nuget API now provide vulnerability data we should store that data in vulnerablecode.
 
 
 Meeting on Tuesday 2023-02-14 at 16:00 UTC
