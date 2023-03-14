@@ -6,11 +6,31 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-03-14 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-03-21 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+Meeting on Tuesday 2023-03-14 at 16:00 UTC
+=====================================================
+
+Agenda:
+  - Pypi improver
+  - CWE
+  - ActivityPub
+  - Improver Structure
+
+John:
+ - Where should we have the improver for pypi validation improver?
+ - Decided that we will have all improvers in improvers directory
+
+Ziad:
+ - Discussed the release of CWE v3.0.0
+ - Shared his proposal regarding ActivityPub.
+
+Tushar:
+ - Changes needed in improver structure to accomodate othe entities than advisories.
 
 Meeting on Tuesday 2023-03-07 at 16:00 UTC
 =====================================================
