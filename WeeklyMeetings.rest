@@ -6,11 +6,26 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-03-21 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-03-28 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+Meeting on Tuesday 2023-03-21 at 16:00 UTC
+=====================================================
+
+Agenda:
+  - CWE imports
+  - ActivityPub GSoC project idea
+  - Univers release
+
+Ziad:
+  - Discussed how different vulnerability advisories store CWE data.
+  - Discussed his approach for ActivityPub GSoC project idea.
+
+Tushar:
+  - Explained what's new in the univers release v30.10.0. 
 
 Meeting on Tuesday 2023-03-14 at 16:00 UTC
 =====================================================
