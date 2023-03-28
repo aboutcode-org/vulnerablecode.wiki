@@ -6,11 +6,31 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-03-28 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-04-04 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+Meeting on Tuesday 2023-03-28 at 16:00 UTC
+=====================================================
+
+Agenda:
+  - Severity normalizer
+  - Design a policy for vulnerabilities
+  - Cargo Version Range
+  - Release for CWE-2
+  - Golang PURLs
+  - Pending PRs
+
+Dennis:
+ - Discussed how we can normalize different severity scoring.
+
+Ziad:
+ - Talked about CargoVersionRange implementation in univers and release for CWE-2.
+
+Tushar:
+ - Discussed the removal of namespace for Golang purls and vulnerablecode pending PRs.
 
 Meeting on Tuesday 2023-03-21 at 16:00 UTC
 =====================================================
