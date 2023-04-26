@@ -6,11 +6,66 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-04-04 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-05-03 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+Meeting on Tuesday 2023-04-25 at 16:00 UTC
+===========================================
+
+Agenda:
+ - Severity Range
+ - Ziad's PRs
+ - Dropping CVSSv2
+ - version 32
+
+Ziad:
+ - Discussed his PR for severity range https://github.com/nexB/vulnerablecode/pull/1179 and also asked review of his several importer PRs.
+
+Dennis:
+ - Discussed that we should drop the CVSSv2 score from vulnerablecode https://github.com/nexB/vulnerablecode/issues/1187.
+
+Tushar:
+ - Talked about the release of version 32 of vulnerablecode.
+
+Meeting on Tuesday 2023-04-18 at 16:00 UTC
+============================================
+
+Agenda:
+ - Changelog on packages and vulnerabilities
+ - Severity Range
+
+Tushar:
+ - Presented the current progress on the changelog structure of packages and vulnerabilities.
+
+Ziad:
+ - Presented screenshots and his work on severity range. 
+
+Meeting on Tuesday 2023-04-11 at 16:00 UTC
+===========================================
+
+Agenda:
+ - Cargo Version
+ - Status on version 32
+ - Refactor gem and make nuget hashable in univers
+ - Dark mode in documentation
+ 
+Ziad:
+ - Discussed this issue https://github.com/nexB/univers/issues/111.
+
+Dennis:
+ - Asked about the status of v32 of vulnerablecode.
+
+Philippe and Keshav:
+ - Discussed this PR https://github.com/nexB/univers/pull/75 for refactoring gem and making nuget hashable in univers.
+
+Swastik:
+ - Discussed the usage of dark mode in vulnerablecode documentation https://github.com/nexB/vulnerablecode/pull/1178.
+
+Tushar:
+ - On version 32 status described that we are very close to release, we just need to merge https://github.com/nexB/vulnerablecode/pull/1169 and https://github.com/nexB/vulnerablecode/pull/1176.
 
 Meeting on Tuesday 2023-03-28 at 16:00 UTC
 =====================================================
