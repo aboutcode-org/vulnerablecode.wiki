@@ -6,11 +6,20 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-05-02 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-06-27 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+Meeting on Tuesday 2023-05-09 at 16:00 UTC
+===========================================
+
+Agenda:
+ - Ruby Improver
+
+Ziad:
+ - Discussed the approach for ruby improver.
 
 Meeting on Tuesday 2023-04-25 at 16:00 UTC
 ===========================================
