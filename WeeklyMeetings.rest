@@ -6,11 +6,55 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-06-27 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-07-04 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+Meeting on Tuesday 2023-06-20 at 16:00 UTC
+===========================================
+
+Agenda:
+ - Insights on Vulnerablecode data
+
+Hritik:
+ - presented insights of VCIO data and discussed the other data sources that we should consider.
+
+Meeting on Tuesday 2023-06-06 at 16:00 UTC
+===========================================
+
+Agenda:
+ - report feature in VCIO
+ - discuss CVSS score transformation
+
+Philippe:
+ - Consider adding reporting feature in VCIO to submit a list of purls and getting vulnerabilities in those PURLs
+
+Ziad:
+ - Metrics to convert CVSSv2 to CVSSv3.
+
+Meeting on Tuesday 2023-05-30 at 16:00 UTC
+===========================================
+
+Agenda:
+ - CVSS
+
+Ziad:
+ - Conversion of CVSSv2 to CVSSv3 scores.
+
+Meeting on Tuesday 2023-05-16 at 16:00 UTC
+===========================================
+
+Agenda:
+ - Issues with Improver and importers
+ - GoLang PackageURLs
+
+Ziad:
+ - Sorting of the affected version range in merge function in problematic
+
+Philippe:
+ - We should store name as is for GoLang purls and should not have namespaces for them.
 
 Meeting on Tuesday 2023-05-09 at 16:00 UTC
 ===========================================
