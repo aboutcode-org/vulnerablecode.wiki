@@ -12,6 +12,54 @@ Upcoming Meeting on Tuesday 2023-07-04 at 16:00 UTC
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
 
+Meeting on Tuesday 2023-08-01 at 16:00 UTC
+===========================================
+
+Agenda:
+ - UI for comparing and showing closest fix
+ - YAML file changing format and pushing events from VCIO to activity pub server
+ - purl.fyi and vulnerablecode insights
+ - Vulnerability status
+
+John:
+ - Shown his progress on the closest and non-vulnerable fix, also got some feedback
+
+Ziad:
+ - Discussed the structure of YAML format for pushing events from VCIO to activity pub server
+
+Dennis:
+ - https://nvd.nist.gov/vuln/vulnerability-status discussed about vulnerability status in NVD
+
+Meeting on Tuesday 2023-07-18 at 16:00 UTC
+===========================================
+
+Agenda:
+ - CVSS vector to scores
+ - Allow searching by CVSS vectors and show CVSS vectors in UI
+ - Passing package context while going from package to vulnerability
+
+Ziad:
+ - Pointed out the discrepancies in converting CVSS vector to score mapping
+
+Philippe:
+ - We should allow search by CVSS vectors and also show vectors in UI for a vulnerability.
+
+Tushar:
+ - Going from a package to vuln, we should pass package context to show only matching packages in the vulnerability view
+
+Meeting on Tuesday 2023-07-04 at 16:00 UTC
+===========================================
+
+Agenda:
+ - API endpoint discussion for purl-sync project
+ - Issues reported by Tom in VCIO
+
+Ziad:
+ - Discussed https://schema.org/Organization and his PR https://github.com/nexB/vulnerablecode/pull/1179
+
+Philippe:
+ - Currently we store a single package with many qualifiers and subpath that pollutes vulnerablecode data https://github.com/nexB/vulnerablecode/issues/1219
+
 Meeting on Tuesday 2023-06-20 at 16:00 UTC
 ===========================================
 
