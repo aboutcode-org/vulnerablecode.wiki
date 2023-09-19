@@ -12,6 +12,37 @@ Upcoming Meeting on Tuesday 2023-07-04 at 16:00 UTC
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
 
+Meeting on Tuesday 2023-08-22 at 16:00 UTC
+===========================================
+
+Agenda:
+ - Apache Tomcat failing test
+
+Ziad:
+ - Due to change in tomcat advisory HTML page the apache tomcat tests were failing
+ - Discussed review comment on his PR
+
+Philippe:
+ - The current data in VCIO is not current.
+
+Meeting on Tuesday 2023-08-15 at 16:00 UTC
+===========================================
+
+Agenda:
+ - Vers in purldb
+
+Keshav:
+ - Adding univers vers support in purlDB
+
+Meeting on Tuesday 2023-08-08 at 16:00 UTC
+===========================================
+
+Agenda:
+ - Planning
+
+Tushar:
+ - Planning for the next milestone
+
 Meeting on Tuesday 2023-08-01 at 16:00 UTC
 ===========================================
 
