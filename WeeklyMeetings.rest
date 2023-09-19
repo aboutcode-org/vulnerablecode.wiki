@@ -6,11 +6,51 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-07-04 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-09-19 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+Meeting on Tuesday 2023-09-12 at 16:00 UTC
+===========================================
+
+Agenda:
+ - History/ Changelog
+ - Vulnerability status
+ - CWE in API
+
+Tushar:
+ - Shown his progress regarding history/changelog for packages and vulnerabilities
+ - Discussed the rejected status on NVD
+
+Philippe:
+ - We should use DISPUTED and other statuses as well on a vulnerability.
+
+Ziad:
+ - Discussed review comments on his PR for adding CWE support in API.
+  
+
+Meeting on Tuesday 2023-09-05 at 16:00 UTC
+===========================================
+
+Agenda:
+ - How to express empty values
+ - Bug in univers
+ - Milestone review
+ - Ziad's GSoC project
+
+Ziad:
+ - Talked about the problems in testing and logical changes needed for his GSoC project
+
+John:
+ - Asked how we can express empty values, the solution that we got was to use ``None`` as value instead of nothing
+
+Philippe:
+ - Milestone review
+
+Keshav:
+ - https://github.com/nexB/univers/issues/117 bug in univers
 
 Meeting on Tuesday 2023-08-22 at 16:00 UTC
 ===========================================
