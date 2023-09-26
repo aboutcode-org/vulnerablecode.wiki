@@ -6,11 +6,23 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-09-28 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-10-03 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+Meeting on Tuesday 2023-09-26 at 16:00 UTC
+==========================================
+
+Ziad:
+ - CVSS Vector - presentation in the UI 
+ - CWE
+
+Tushar:
+ - New releases in VCIO
+ - Milestone review
+
 
 Meeting on Tuesday 2023-09-19 at 16:00 UTC
 ==========================================
