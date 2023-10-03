@@ -6,11 +6,33 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-10-03 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-10-10 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+Meeting on Tuesday 2023-10-03 at 16:00 UTC
+==========================================
+Dennis:
+ - CSAF format and Vulnerability reachability issues
+
+Keshav:
+ - Detaching CWE Fork
+
+Ziad:
+ - Adding support to CVSS vector to UI
+ - Merging PRs for GSoC project
+
+Philippe:
+ - Features and setups in test suite
+ - VulnTotal like approach for Vulnerablecode
+
+Tushar:
+ - Statuses on vulnerabilities
+
+Hritik:
+ - VulnTotal like structure https://github.com/nexB/vulnerablecode/issues/1316
 
 Meeting on Tuesday 2023-09-26 at 16:00 UTC
 ==========================================
