@@ -6,11 +6,33 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-10-10 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-10-24 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+Meeting on Tuesday 2022-10-17 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - Ziyad: Feedback on CVSS vector color coding.
+    - Hritik: VCIO data quality issue.
+
+Participants:
+    - Ayan (@AyanSinhaMahapatra)
+    - Dennis (@DennisClark)
+    - Hritik (@Hritik14)
+    - John (@johnmhoran)
+    - Keshav (@keshav-space)
+    - Ziyad (@ziadhany)
+
+
+Discussions:
+
+- Color coded CVSS vector attributes looking good. Ziyad will complete the implementation for displaying attributes in appropriate color.
+
+- Hritik found that VCIO is not displaying all the affected versions for given vulnerability. For example https://github.com/advisories/GHSA-fpcf-qr79-hjqp CVE-2023-43667 is affecting ``>= 1.4.0, < 1.8.0`` but VCIO is only showing ``pkg:maven/org.apache.inlong/inlong@1.4.0`` in affected packages. Hritik will add an issue to track this bug.
 
 Meeting on Tuesday 2023-10-03 at 16:00 UTC
 ==========================================
