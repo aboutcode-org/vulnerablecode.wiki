@@ -6,11 +6,62 @@ See https://www.timeanddate.com/worldclock/meeting.html to get the time in your 
 Join us at https://gitter.im/aboutcode-org/vulnerablecode 
 And https://meet.jit.si/VulnerableCode
 
-Upcoming Meeting on Tuesday 2023-10-24 at 16:00 UTC
+Upcoming Meeting on Tuesday 2023-10-31 at 16:00 UTC
 =====================================================
 
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
+
+Meeting on Tuesday 2022-10-24 at 16:00 UTC
+=====================================================
+
+Agenda:
+    - John: Issue of duplicate PackageURLs
+    - Ziyad: Feedback on CVSS vector attribute presentation and PurlSync logo for package ecosystem
+    - Philippe: Feedback from visit to hack.lu conference
+
+Participants:
+    - Ayan (@AyanSinhaMahapatra)
+    - Dennis (@DennisClark)
+    - John (@johnmhoran)
+    - Keshav (@keshav-space)
+    - Philippe (@pombredanne)
+    - Tushar (@TG1999)
+    - Ziyad (@ziadhany)
+
+
+Discussions:
+
+- John found the issue of duplicate PackageURLs, arising due to use of JSONField for purl qualifiers https://github.com/nexB/vulnerablecode/issues/1278#issuecomment-1775922964.
+	Philip: We aren't gonna use the qualifier 99% of the time, We should revert to using string for qualifier instead of JSONField
+		We will implement this in 4 steps 
+			- Plain data migration where we construct a complete qualifier from existing JSONField and keep the qualifier string in the JSONField itself.
+			- Create a new CharField ``qualifier2`` and populate the value from step 1.
+			- Delete the original ``qualifier`` field and rename ``qualifier2`` to ``qualifier``.
+			- Relax the unique together constrain and fix the data quality (identify the fix based on pattern). Once the data quality is fixed, re-enable the unique together.
+
+	John: When using PURL with a qualifier for query, we also get bunch of unrelated results.  
+	
+        Philip: These are two separate issues, and we'll handle them independently. We need to differentiate the use case - 
+
+             When I do ``lookup`` I want the exact result or no result but when I do ``search`` I want to get the best possible result. 
+
+        At the UI level, we want to have the advanced search capability like we have in ScanCode.io, and We need to figure out how we can incorporate the lookup/search behavior in API. 
+
+- CVSS vector attributes are looking good, we should use Black color instead of Red.
+- Ziyad has added the logos to the package ecosystem in PurlSync, and it's looking great already.
+	Philip: Maybe we can have a better name for PurlSync.
+
+        Ziyad: Will try to come up with some suggestions on this in our next meet.
+
+	Philip: We can separately sync up on how to go about the Pilot deployment of PurlSync and along with the campaign for the same, so folks from the community can give feedback.
+
+- Philip delivered 3 presentations at `hack.lu <https://hack.lu/>`_ conference.
+	- **SBOMs: are they a threat or a menace?** https://pretalx.com/hack-lu-2023/talk/PUXBQ8/
+	- **Non vulnerable package dependency resolution** https://pretalx.com/hack-lu-2023/talk/Z7UP7B/
+	- **The composition analysis of binary Java, ELF, Go, and JavaScript apps** https://pretalx.com/hack-lu-2023/talk/MNCC3H/
+
+	Philip: Most of the folks were from Threat Intelligence (CTI) and Incidence Response (CERT) and there seems to be consensus among the folks that SBOM/PURL if better leveraged at an early stage can save a lot of effort that goes into firefighting when thing hits the fan.
 
 Meeting on Tuesday 2022-10-17 at 16:00 UTC
 =====================================================
