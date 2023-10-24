@@ -12,7 +12,7 @@ Upcoming Meeting on Tuesday 2023-10-31 at 16:00 UTC
 Agenda:
     - (Post your agenda in gitter and we'll add it here)
 
-Meeting on Tuesday 2022-10-24 at 16:00 UTC
+Meeting on Tuesday 2023-10-24 at 16:00 UTC
 =====================================================
 
 Agenda:
@@ -63,7 +63,7 @@ Discussions:
 
 	Philip: Most of the folks were from Threat Intelligence (CTI) and Incidence Response (CERT) and there seems to be consensus among the folks that SBOM/PURL if better leveraged at an early stage can save a lot of effort that goes into firefighting when thing hits the fan.
 
-Meeting on Tuesday 2022-10-17 at 16:00 UTC
+Meeting on Tuesday 2023-10-17 at 16:00 UTC
 =====================================================
 
 Agenda:
