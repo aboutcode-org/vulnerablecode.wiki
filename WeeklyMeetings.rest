@@ -8,7 +8,7 @@ Old meeting notes been moved to:
 - https://github.com/nexB/VulnerableCode/wiki/MeetingMinutes2023
 - https://github.com/nexB/VulnerableCode/wiki/MeetingMinutes2022
 - https://github.com/nexB/VulnerableCode/wiki/MeetingMinutes2021
-- https://github.com/nexB/vulnerablecode/wiki/MeetingMinutes2020
+- https://github.com/nexB/vulnerableCode/wiki/MeetingMinutes2020
 
 Here are the running meeting notes:
 
