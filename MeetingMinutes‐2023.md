@@ -40,20 +40,19 @@ Discussions:
 
 	John: When using PURL with a qualifier for query, we also get bunch of unrelated results.  
 	
-        Philip: These are two separate issues, and we'll handle them independently. We need to differentiate the use case - 
-
-             When I do ``lookup`` I want the exact result or no result but when I do ``search`` I want to get the best possible result. 
-
-        At the UI level, we want to have the advanced search capability like we have in ScanCode.io, and We need to figure out how we can incorporate the lookup/search behavior in API. The advanced search capability enables the user to:
-- enter <fieldname>=string to get results with an exact match on a field
-- enter <fieldname>:string to get results where the field contains the string
-- enter <fieldname>^string to get results where the field starts with the string 
+  Philip: These are two separate issues, and we'll handle them independently. We need to differentiate the use case - 
+  When I do ``lookup`` I want the exact result or no result but when I do ``search`` I want to get the best possible result.
+  At the UI level, we want to have the advanced search capability like we have in ScanCode.io, and We need to figure out
+  how we can incorporate the lookup/search behavior in API. The advanced search capability enables the user to:
+  - enter <fieldname>=string to get results with an exact match on a field
+  - enter <fieldname>:string to get results where the field contains the string
+  - enter <fieldname>^string to get results where the field starts with the string 
 
 - CVSS vector attributes are looking good, we should use Black color instead of Red.
 - Ziyad has added the logos to the package ecosystem in PurlSync, and it's looking great already.
 	Philip: Maybe we can have a better name for PurlSync.
 
-        Ziyad: Will try to come up with some suggestions on this in our next meet.
+  Ziyad: Will try to come up with some suggestions on this in our next meet.
 
 	Philip: We can separately sync up on how to go about the Pilot deployment of PurlSync and along with the campaign for the same, so folks from the community can give feedback.
 
