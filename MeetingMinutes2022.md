@@ -5,7 +5,7 @@ Join us at https://meet.jit.si/VulnerableCode
 
 The current meeting notes is at:
 
-- https://github.com/nexB/VulnerableCode/wiki/MeetingMinutes
+- https://github.com/nexB/VulnerableCode/wiki/WeeklyMeetings
 
 Here are the running meeting notes:
 
