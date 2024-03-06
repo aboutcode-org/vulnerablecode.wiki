@@ -1,6 +1,5 @@
 + [Abstract](https://github.com/nexb/vulnerablecode/wiki/Abstract)
 + [Outline](https://github.com/nexb/vulnerablecode/wiki/Outline)
-+ [Blank-Page](https://github.com/nexb/vulnerablecode/wiki/Blank-Page)
 + [Project-Architecture](https://github.com/nexb/vulnerablecode/wiki/Project-Architecture)
 + [Database-Architecture](https://github.com/nexb/vulnerablecode/wiki/Database-Architecture)
 + [Future-Vision](https://github.com/nexb/vulnerablecode/wiki/Future-Vision)
