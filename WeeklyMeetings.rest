@@ -1,5 +1,5 @@
-| We meet online on Tuesday at **16:00 UTC**. 
-| See https://www.timeanddate.com/worldclock/meeting.html to get the time in your timezone.
+| We meet online on Tuesday at **15:00 UTC** i.e. **8:00 AM PDT**, **5:00 PM CEST** and **8:30 PM IST**. 
+| See https://savvytime.com/converter/pdt-to-ist-cest-utc/8am to get the time in your timezone.
 | 
 | Join us at https://meet.jit.si/VulnerableCode
 | 
