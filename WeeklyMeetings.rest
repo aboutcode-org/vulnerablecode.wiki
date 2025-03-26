@@ -3,15 +3,3 @@
 | 
 | Join us at https://meet.jit.si/VulnerableCode
 | 
-Old meeting notes been moved to:
-
-- https://github.com/nexB/VulnerableCode/wiki/MeetingMinutes2023
-- https://github.com/nexB/VulnerableCode/wiki/MeetingMinutes2022
-- https://github.com/nexB/VulnerableCode/wiki/MeetingMinutes2021
-- https://github.com/nexB/vulnerableCode/wiki/MeetingMinutes2020
-
-Here are the running meeting notes:
-
-
-Meeting on Tuesday 2024-2-13 at 16:00 UTC
-=====================================================
